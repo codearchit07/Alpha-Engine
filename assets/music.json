@@ -1,0 +1,79 @@
+{
+  // ===========================================================================
+  // music.json — ALL audio, grouped by game state. No sound file name lives in
+  // the game code; the code only asks for a state ("match.player.hurt").
+  //
+  // A CUE is an object with a "file":
+  //     "file"           path under assets/ ("" or missing = no sound for this state yet).
+  //                      .wav (uncompressed PCM) and .ogg (Vorbis) are both supported.
+  //     "volume"         gain multiplier (default 1)
+  //     "pitch"          base pitch (default 1)
+  //     "pitchVariance"  random +/- pitch so repeats don't sound identical (default 0)
+  //     "range"          > 0 = positional 3D sound, audible up to this many metres;
+  //                      0 / missing = plain 2D sound
+  //     "loop"           true/false      "fadeIn"  seconds (music)
+  //     "category"       "sfx" (default) | "music" | "voice" | "interface"
+  //
+  // States:
+  //   lobby.music                     plays on the lobby screen
+  //   match.music                     plays while a match runs (optional)
+  //   match.player.*                  footstep jump fall land hurt death
+  //   match.enemy.*                   alert search shoot hurt death footstep
+  //   match.teammate.*                same as enemy; anything missing falls back to match.enemy.*
+  //   weapons.default.*               muzzle reload empty equip  (used by any weapon without its own)
+  //   weapons.<Pistol|Rifle|...>.*    per-weapon override, named like weapon.cfg
+  //   ui.*                            click start ...
+  // ===========================================================================
+  "volumes": { "master": 1.0, "music": 1.0, "sfx": 1.0, "voice": 1.0, "interface": 1.0 },
+
+  "lobby": {
+    "music": { "file": "audio/lobby_music.wav", "volume": 0.7, "loop": true, "category": "music" }
+  },
+
+  "match": {
+    "music": { "file": "", "volume": 0.5, "loop": true, "category": "music" },
+
+    "player": {
+      "footstep": { "file": "audio/footstep.wav",     "volume": 0.55, "pitchVariance": 0.06 },
+      "jump":     { "file": "audio/jump.wav",         "volume": 0.8 },
+      "fall":     { "file": "",                       "volume": 0.9 },
+      "land":     { "file": "audio/land.wav",         "volume": 0.8,  "pitchVariance": 0.05 },
+      "hurt":     { "file": "audio/player_hurt.wav",  "volume": 0.85, "pitchVariance": 0.05 },
+      "death":    { "file": "audio/player_death.wav", "volume": 1.0 }
+    },
+
+    "enemy": {
+      "alert":    { "file": "voice/enemy_alert.wav",     "volume": 1.0,  "range": 25, "category": "voice" },
+      "search":   { "file": "voice/enemy_search.wav",    "volume": 0.85, "range": 20, "category": "voice" },
+      "shoot":    { "file": "sounds/enemy_rifle.wav",    "volume": 1.0,  "range": 60 },
+      "hurt":     { "file": "voice/enemy_hurt.wav",      "volume": 0.9,  "range": 15, "category": "voice" },
+      "death":    { "file": "voice/enemy_death.wav",     "volume": 1.0,  "range": 18, "category": "voice" },
+      "footstep": { "file": "sounds/footstep_dirt.wav",  "volume": 0.55, "pitchVariance": 0.08 }
+    },
+
+    // Teammates use the enemy sounds unless you list their own here.
+    "teammate": {
+      "alert":  { "file": "" },
+      "hurt":   { "file": "" },
+      "death":  { "file": "" }
+    }
+  },
+
+  "weapons": {
+    "default": {
+      "muzzle": { "file": "audio/gun.wav", "volume": 1.0, "pitchVariance": 0.03 },
+      "reload": { "file": "" },
+      "empty":  { "file": "" },
+      "equip":  { "file": "" }
+    },
+    "Pistol":  { "muzzle": { "file": "audio/gun.wav", "volume": 0.9, "pitchVariance": 0.03 } },
+    "Rifle":   { "muzzle": { "file": "audio/gun.wav", "volume": 1.0, "pitchVariance": 0.03 } },
+    "Sniper":  { "muzzle": { "file": "audio/gun.wav", "volume": 1.0, "pitch": 0.8,  "pitchVariance": 0.02 } },
+    "Shotgun": { "muzzle": { "file": "audio/gun.wav", "volume": 1.0, "pitch": 0.7,  "pitchVariance": 0.04 } }
+  },
+
+  "ui": {
+    "click": { "file": "", "category": "interface" },
+    "start": { "file": "", "category": "interface" }
+  }
+}

@@ -1,0 +1,106 @@
+# assets/Rigs/humanoid.toml - one animation rig (a DataObject: scripts see it as RigData). Replaces animation.json.
+# [[clips]] / [[layers]] are arrays of tables, [states] maps a game state to its candidate clip names.
+#
+#
+# rigs.<name>.clips   which clips a character of this rig has:
+# name    what the game calls the clip
+# file    the glTF file it comes from. The character's own file (its
+# skin) or ANY other file, even an animation-only one.
+# Clips are matched to bones BY NAME (prefix / case / bone count
+# don't matter), so any animation plays on any mesh whose bone
+# names correspond.
+# source  the animation's name inside that file ("" = the first one)
+# loop    true/false      speed   playback speed multiplier
+# translation  how the file's bone translations are used (only matters for a clip
+# that comes from a DIFFERENT file than the character):
+# "root" (default)  rotations drive every bone, only the hips also take
+# the file's translation. Keeps the character's own
+# proportions — the right choice for retargeting.
+# "all"             every bone uses the file's translations (only for
+# animations made for exactly this skeleton)
+# "none"            rotation only (in-place)
+# scale   true = use the file's bone scale channels (default false)
+# enabled false = keep the entry but don't load it
+# rigs.<name>.states  which clip plays for a game state. Each state lists
+# candidate clip names; the first one the character has is used, so a
+# state can fall back (Idle -> Walk) when a dedicated clip is missing.
+# A state is ANY key a script plays: Anim.Play(node, "Walk", fade). The ones below are what AnimStates.gs
+# (player locomotion) and Enemy.gs use; add your own and play them from a script. A key with no entry here
+# plays the clip of that name.
+# ===========================================================================
+
+[RigData]
+default = true
+Order = 0
+
+[[clips]]
+name = "Walk"
+file = "Animation/Walking.glb"
+source = "Walking"
+loop = true
+speed = 1.0
+
+[[clips]]
+name = "Idle"
+file = "Animation/Idle.gltf"
+source = "Idle"
+loop = true
+speed = 1.0
+
+[[clips]]
+name = "Jump"
+file = "Animation/Jump.gltf"
+source = "Jump"
+loop = false
+speed = 1.4
+
+[[clips]]
+name = "Sprint"
+file = "Animation/Sprint.gltf"
+source = "Sprint"
+loop = true
+speed = 1.0
+
+[[clips]]
+name = "Run"
+file = "Animation/Running.gltf"
+source = ""
+loop = true
+speed = 1.0
+enabled = false
+
+[[clips]]
+name = "Jump"
+file = "Animation/Jump.gltf"
+source = ""
+loop = false
+speed = 1.0
+enabled = false
+
+[[clips]]
+name = "Shoot"
+rotation = "local"
+file = "Animation/Gunplay.gltf"
+source = "Shoot"
+loop = true
+speed = 1.0
+enabled = true
+
+[states]
+Idle = ["Idle", "Walk"]
+Walk = ["Walk"]
+StrafeLeft = ["StrafeLeft", "Walk"]      # drop a strafe clip in (a [[clips]] named StrafeLeft / StrafeRight / WalkBack) and it is used; until then Walk plays
+StrafeRight = ["StrafeRight", "Walk"]
+WalkBack = ["WalkBack", "Walk"]
+Sprint = ["Run", "Walk"]
+Jump = ["Jump", "Walk"]
+Fall = ["Fall", "Jump", "Walk"]
+Land = ["Land", "Idle", "Walk"]
+Shoot = ["Shoot", "Idle", "Walk"]
+ShootWalk = ["ShootWalk", "Shoot", "Walk"]
+Reload = ["Reload", "Idle", "Walk"]
+AimIdle = ["AimIdle", "Idle", "Walk"]
+AimWalk = ["AimWalk", "Walk"]
+MeleeAttack = ["MeleeAttack", "Walk"]
+TakeDamage = ["TakeDamage", "Walk"]
+Death = ["Death", "Idle", "Walk"]

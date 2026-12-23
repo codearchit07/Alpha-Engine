@@ -1,0 +1,29 @@
+[hit_leaf]
+# A burst of green leaves where a shot hits an enemy (Particles.Burst("hit_leaf", position, direction); Bullet.gs, [Export] hit.effect).
+# Leaves kick out wide, then drift down and spin while they fade (about a metre from the hit: near the target, but still a leaf burst).
+# The sprite is assets/hit_leaf.png (leaf-shaped, white / light so the colours below tint it; transparent background).
+
+Texture = "hit_leaf.png"
+Additive = false           # true = glow blending
+DepthTest = true           # leaves hide behind walls and bodies
+
+CountMin = 16              # particles per burst (random between the two)
+CountMax = 26
+LifeMin = 0.40             # seconds
+LifeMax = 0.65
+ScaleMin = 0.08            # metres: the sprite's size at birth
+ScaleMax = 0.16
+ScaleEnd = 0.8             # size at the end of its life, as a share of the start size
+SpeedMin = 0.3             # m/s: the outward kick
+SpeedMax = 0.8
+Spread = 45.0             # degrees: half angle of the cone around the hit direction (180 = every direction)
+Forward = 0.12             # the share of the kick kept along the burst direction (toward the shooter): leaves fan out SIDEWAYS, hardly forward
+Gravity = 7.0              # m/s^2 down (slight)
+Drag = 3.0                 # 1/s: share of the speed lost per second
+SpinMin = -540.0           # degrees/s, random per particle (the start rotation is random too)
+SpinMax = 540.0
+ColorA = [0.18, 0.62, 0.12]    # every leaf gets a random mix of the two greens
+ColorB = [0.45, 0.85, 0.20]
+AlphaStart = 1.0           # opacity: alpha = AlphaStart + (AlphaEnd - AlphaStart) * age / lifetime
+AlphaEnd = 0.0
+Radius = 0.06              # metres: the burst starts inside a ball of this size

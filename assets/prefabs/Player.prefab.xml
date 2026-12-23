@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlphaPrefab xmlns:alpha="https://alpha-engine.dev/xml">
+    <!-- The local player: the human on this device. Match.gs instantiates it for the participant whose character is "soldier"
+         and sets team / health / hit shapes from the data. -->
+    <Resources>
+        <ArrayMesh alpha:id="@+id/ext_character" alpha:src="res://Models/Character_Arm.glb"/>
+    </Resources>
+    <Character3D
+        alpha:id="@+id/player_character"
+        alpha:name="PlayerCharacter"
+        alpha:controller="local"
+        alpha:skinWidth="0.03"
+        alpha:stepUp="0.5">
+        <Script alpha:src="res://scripts/PlayerMover.gsrc"/>
+        <Script alpha:src="res://scripts/AimAssist.gsrc"/>
+        <MeshInstance
+            alpha:mesh="@id/ext_character"
+            alpha:rig="humanoid"/>
+        <CapsuleCollider3D
+            alpha:layer="character" alpha:mask="default"
+            alpha:radius="0.62"
+            alpha:height="1.24"
+            alpha:center="0,0.62,0"/>
+        <Camera3D
+            alpha:id="@+id/main_camera"
+            alpha:name="MainCamera"
+            alpha:fovDefault="1.05"
+            alpha:distance="3.2"
+            alpha:rightOffset="0.383"
+            alpha:eyeHeight="1.56"
+            alpha:maxPitch="0.98"
+            alpha:minPitch="-1.3"
+            alpha:inheritRotation="false"
+            alpha:transform="Transform3D(0,0,0,0,0,0,1,1,1)">
+            <Script alpha:src="res://scripts/Camera.gsrc"/>
+        </Camera3D>
+        <!-- The hand: Weapon.gs puts the equipped weapon's prefab (WeaponData.WeaponPrefab) in here. -->
+        <NodeObject
+            alpha:id="@+id/player_weapon"
+            alpha:name="PlayerWeapon"
+            alpha:attachBone="mixamorig:RightHand"
+            alpha:transform="Transform3D(0,0.115,0,0,180,90,0.4,0.4,0.4)">
+            <Script alpha:src="res://scripts/Weapon.gsrc"/>
+            <Script alpha:src="res://scripts/WeaponMotion.gsrc"/>
+        </NodeObject>
+        <!-- Colliders on bones: they follow the animation and never block anyone (triggers). A bullet that touches one gets OnCollisionEnter / OnTriggerEnter
+             with this node; Bullet.gs finds the character it belongs to. Tune radius / height / center in bone space with draw-colliders = true in engine_config.toml. -->
+        <Collision3D alpha:name="HeadCollider" alpha:attachBone="mixamorig:Head">
+            <SphereCollider3D alpha:radius="0.12" alpha:center="0,0.1,0" alpha:trigger="true" alpha:layer="head" alpha:mask="projectile"/>
+        </Collision3D>
+        <Collision3D alpha:name="BodyCollider" alpha:attachBone="mixamorig:Spine2">
+            <CapsuleCollider3D alpha:radius="0.30" alpha:height="1.0" alpha:center="0,-0.1,0" alpha:trigger="true" alpha:layer="hitbox" alpha:mask="projectile"/>
+        </Collision3D>
+    </Character3D>
+</AlphaPrefab>

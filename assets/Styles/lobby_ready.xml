@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lobby READY button: a slanted green slab. -->
+<style>
+    <text color="#04210F"/>
+    <vector width="200au" height="52au" viewportWidth="200" viewportHeight="52" quality="2">
+        <path pathData="M10,2 L198,2 L190,50 L2,50 Z" fillColor="#FF3EE08F" fillColor2="#FF12A86A" fillAngle="90" strokeColor="#FFB6FFD9" strokeWidth="2"/>
+    </vector>
+</style>

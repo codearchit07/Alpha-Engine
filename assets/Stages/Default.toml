@@ -1,0 +1,17 @@
+# The lobby stage. To use your own .glb terrain:
+#   1. copy it to assets/Models/LobbyTerrain.glb (or edit the path in prefabs/LobbyTerrain.prefab.xml),
+#   2. set  Terrain = "res://prefabs/LobbyTerrain.prefab.xml"  below,
+#   3. set SpotX/SpotY/SpotZ to a point on the terrain where the party should stand (SpotY = the ground height there).
+[StageData]
+
+Order = 0
+Terrain = ""
+TerrainX = 0.0
+TerrainY = 0.0
+TerrainZ = 0.0
+TerrainYaw = 0.0
+SpotX = 0.0
+SpotY = 0.0
+SpotZ = 0.0
+CameraDistance = 4.2
+Spacing = 1.5

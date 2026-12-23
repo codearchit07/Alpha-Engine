@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A general HUD button: dark glass, cut top-left and bottom-right corners. -->
+<style>
+    <text color="#F1F5F9"/>
+    <vector width="120au" height="52au" viewportWidth="120" viewportHeight="52" quality="2">
+        <path pathData="M8,0 L120,0 L120,44 L112,52 L0,52 L0,8 Z" fillColor="#D9141C28" fillColor2="#D90A0F18" fillAngle="90"/>
+        <path pathData="M8,0 L120,0 L120,20 L0,20 L0,8 Z" fillColor="#12FFFFFF"/>
+    </vector>
+</style>

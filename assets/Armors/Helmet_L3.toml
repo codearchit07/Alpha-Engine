@@ -1,0 +1,9 @@
+[ArmorData]
+Slot = "Helmet"
+Label = "Helmet Lv.3"
+CoversBody = false
+CoversHead = true
+Absorb = 0.6
+Durability = 120.0
+DurabilityLoss = 1.0
+Price = 500

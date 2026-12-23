@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlphaPrefab xmlns:alpha="https://alpha-engine.dev/xml">
+    <!-- A display copy of the local character (the lobby party): no controller, no scripts. -->
+    <Resources>
+        <ArrayMesh alpha:id="@+id/ext_character" alpha:src="res://Models/Character_Arm.glb"/>
+    </Resources>
+    <Character3D
+        alpha:id="@+id/lobby_character"
+        alpha:name="LobbyCharacter">
+        <MeshInstance
+            alpha:mesh="@id/ext_character"
+            alpha:rig="humanoid"/>
+        <CapsuleCollider3D
+            alpha:layer="character" alpha:mask="default"
+            alpha:radius="0.62"
+            alpha:height="1.24"
+            alpha:center="0,0.62,0"/>
+    </Character3D>
+</AlphaPrefab>

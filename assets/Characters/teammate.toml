@@ -1,0 +1,25 @@
+[CharacterData]
+
+Prefab = Resource("res://prefabs/Enemy.prefab.xml")
+Controller = "ai"
+Order = 2
+Hp = 100
+Vest = "Vest_L1"
+Helmet = "Helmet_L1"
+Weapon = "Rifle"
+DetectionRange = 30.0
+AttackRange = 12.0
+ChaseSpeed = 2.8
+RunSpeed = 5.0
+PatrolSpeed = 1.4
+PatrolRadius = 5.0
+AttackDamage = 10
+AttackCooldown = 1.0
+AimSpreadDeg = 3.5
+BurstShots = 3
+ReactionTime = 0.7
+CoverHealth = 0.4
+CoverTime = 3.0
+CoverRadius = 9.0
+Acceleration = 0.18
+TurnSpeed = 220.0

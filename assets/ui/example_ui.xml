@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Canvas
+    xmlns:alpha="http://schemas.alphaengine.dev/ui"
+    alpha:renderMode="ScreenSpaceOverlay"
+    alpha:width="match_parent"
+    alpha:height="match_parent"
+    alpha:orientation="vertical"
+    alpha:padding="24dp"
+    alpha:bgColor="#171923">
+
+    <TextView
+        alpha:id="@+id/title"
+        alpha:width="match_parent"
+        alpha:height="wrap_content"
+        alpha:text="Alpha Engine"
+        alpha:textSize="28sp"
+        alpha:textColor="#FFFFFF"
+        alpha:textStyle="bold"
+        alpha:marginBottom="8dp"/>
+
+    <TextView
+        alpha:id="@+id/subtitle"
+        alpha:width="match_parent"
+        alpha:height="wrap_content"
+        alpha:text="Game UI - Main Menu"
+        alpha:textSize="14sp"
+        alpha:textColor="#A5AAB8"
+        alpha:marginBottom="32dp"/>
+
+    <LinearLayout
+        alpha:id="@+id/menu_card"
+        alpha:width="match_parent"
+        alpha:height="wrap_content"
+        alpha:orientation="vertical"
+        alpha:padding="20dp"
+        alpha:bgColor="#252A38"
+        alpha:cornerRadius="16dp">
+
+        <TextView
+            alpha:id="@+id/welcome"
+            alpha:width="match_parent"
+            alpha:height="wrap_content"
+            alpha:text="Welcome Back"
+            alpha:textSize="22sp"
+            alpha:textColor="#FFFFFF"
+            alpha:textStyle="bold"
+            alpha:marginBottom="8dp"/>
+
+        <TextView
+            alpha:id="@+id/description"
+            alpha:width="match_parent"
+            alpha:height="wrap_content"
+            alpha:text="Continue your adventure."
+            alpha:textSize="14sp"
+            alpha:textColor="#B8C0D4"
+            alpha:marginBottom="24dp"/>
+
+        <Button
+            alpha:id="@+id/play_button"
+            alpha:width="match_parent"
+            alpha:height="56dp"
+            alpha:text="PLAY"
+            alpha:bgColor="#547FE8"
+            alpha:textColor="#FFFFFF"
+            alpha:cornerRadius="12dp"
+            alpha:onClick="onPlayClicked"
+            alpha:marginBottom="12dp"/>
+
+        <Button
+            alpha:id="@+id/settings_button"
+            alpha:width="match_parent"
+            alpha:height="56dp"
+            alpha:text="Settings"
+            alpha:bgColor="#353B4B"
+            alpha:textColor="#FFFFFF"
+            alpha:cornerRadius="12dp"
+            alpha:onClick="onSettingsClicked"/>
+
+    </LinearLayout>
+
+    <TextView
+        alpha:id="@+id/footer"
+        alpha:width="match_parent"
+        alpha:height="wrap_content"
+        alpha:text="Version 1.0"
+        alpha:textSize="12sp"
+        alpha:textColor="#9AA3B5"
+        alpha:gravity="center"
+        alpha:marginTop="24dp"/>
+
+</Canvas>

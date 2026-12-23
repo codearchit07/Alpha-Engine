@@ -1,0 +1,16 @@
+[CharacterData]
+
+Prefab = Resource("res://prefabs/Player.prefab.xml")
+Controller = "local"
+DisplayPrefab = Resource("res://prefabs/LobbyCharacter.prefab.xml")
+Order = 0
+Vest = "Vest_L2"
+Helmet = "Helmet_L1"
+Hp = 100
+WalkSpeed = 3.0
+SprintSpeed = 5.0
+JumpForce = 5.2
+CoyoteTime = 0.1
+JumpBuffer = 0.12
+UnstickRadius = 6.0
+DebugPhysics = true

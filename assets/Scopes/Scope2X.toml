@@ -1,0 +1,6 @@
+[ScopeData]
+# a red-dot / low-power optic
+Label = "2X"
+Zoom = 2.0
+Overlay = "ui/ui_Scope_2x.png"
+HideCrosshair = false

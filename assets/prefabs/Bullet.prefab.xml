@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlphaPrefab xmlns:alpha="https://alpha-engine.dev/xml">
+    <Resources>
+        <ArrayMesh alpha:id="@+id/bullet_mesh" alpha:src="res://Models/Bullet.obj"/>
+    </Resources>
+    <!-- A pooled bullet: a hidden Collision3D (a small sphere) moved by the engine through its Velocity; Bullet.gs reacts to OnCollisionEnter. Scene.InstantiatePrefab("prefabs/Bullet.prefab.xml", ...) makes a pool template. -->
+    <Collision3D alpha:id="@+id/bullet" alpha:name="Bullet" alpha:visible="false" alpha:noBatch="true" alpha:transform="Transform3D(0,0,0,0,0,0,1,1,1)">
+        <MeshInstance alpha:mesh="@id/bullet_mesh"/>
+        <SphereCollider3D alpha:radius="0.04" alpha:trigger="true" alpha:layer="projectile" alpha:mask="default,hitbox,head"/>
+        <Script alpha:src="res://scripts/Bullet.gsrc"/>
+    </Collision3D>
+</AlphaPrefab>

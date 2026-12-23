@@ -1,0 +1,9 @@
+[ArmorData]
+Slot = "Vest"
+Label = "Vest Lv.3"
+CoversBody = true
+CoversHead = false
+Absorb = 0.6
+Durability = 200.0
+DurabilityLoss = 1.0
+Price = 600

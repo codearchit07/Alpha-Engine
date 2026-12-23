@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hit marker for a headshot or an elimination: the same four ticks, red. -->
+<style>
+    <vector width="64au" height="64au" viewportWidth="64" viewportHeight="64" quality="2">
+        <path pathData="M41.9,24.9 L39.1,22.1 L50.4,10.8 L53.2,13.6 Z" fillColor="#FFFF3B30"/>
+        <path pathData="M22.1,24.9 L24.9,22.1 L13.6,10.8 L10.8,13.6 Z" fillColor="#FFFF3B30"/>
+        <path pathData="M41.9,39.1 L39.1,41.9 L50.4,53.2 L53.2,50.4 Z" fillColor="#FFFF3B30"/>
+        <path pathData="M22.1,39.1 L24.9,41.9 L13.6,53.2 L10.8,50.4 Z" fillColor="#FFFF3B30"/>
+    </vector>
+</style>

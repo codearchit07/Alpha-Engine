@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A row inside a panel (Backpack, Store): a faint light card. -->
+<style>
+    <background color="#26FFFFFF" cornerRadius="8au"/>
+    <pressed color="#40FFFFFF"/>
+    <text color="#F1F5F9"/>
+</style>

@@ -1,0 +1,34 @@
+[WeaponData]
+
+Order = 1
+WeaponName = "P90"
+MagazineSize = 15
+ReserveAmmo = 42
+ReloadTime = 1.4
+Price = 210
+Icon = "ui/p90_img.png"
+Rof = 11
+Damage = 35
+BulletSpeed = 720.0
+MuzzleSound = "audio/gun.wav"
+MuzzleVolume = 1.0
+MuzzlePitch = 1.0
+MuzzlePitchVariance = 0.03
+BulletLife = 3.0
+BulletGravity = false
+AimAssist = true
+AimScale = 2.0
+FireDelay = 0.02
+RecoilEnabled = true
+AimStrength = 10.0
+SpreadDeg = 0.30
+SpreadAdsDeg = 0.068
+SpreadMoveDeg = 0.184
+SpreadShotDeg = 0.216
+SpreadMaxDeg = 0.489
+SpreadRecovery = 2.0
+SpreadYawDeg = 0.127
+HeadshotMult = 3.0
+KickPitchDeg = 0.12
+KickYawDeg = 0.04
+WeaponPrefab = Resource("res://prefabs/WeaponRifle.prefab.xml")

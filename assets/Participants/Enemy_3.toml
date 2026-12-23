@@ -1,0 +1,7 @@
+[ParticipantData]
+
+Order = 3
+Team = 2
+Character = "enemy"
+Pos = [2.0, 0.0, 0.0]
+Yaw = 180.0

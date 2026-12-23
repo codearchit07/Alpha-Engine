@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlphaPrefab xmlns:alpha="https://alpha-engine.dev/xml">
+    <!-- A bot. Match.gs instantiates it once per AI participant. -->
+    <Resources>
+        <ArrayMesh alpha:id="@+id/ext_character" alpha:src="res://Models/Character_Arm.glb"/>
+    </Resources>
+    <Character3D
+        alpha:id="@+id/enemy"
+        alpha:name="Enemy"
+        alpha:controller="ai"
+        alpha:skinWidth="0.03"
+        alpha:stepUp="0.5">
+        <MeshInstance
+            alpha:mesh="@id/ext_character"
+            alpha:rig="humanoid"/>
+        <CapsuleCollider3D
+            alpha:layer="character" alpha:mask="default"
+            alpha:radius="0.62"
+            alpha:height="1.24"
+            alpha:center="0,0.62,0"/>
+        <Script alpha:src="res://scripts/Enemy.gsrc"/>
+        <!-- The hand: EnemyWeapon.gs puts the weapon of CharacterData.Weapon in here (same hand transform as the player's PlayerWeapon). -->
+        <NodeObject
+            alpha:id="@+id/enemy_hand"
+            alpha:name="EnemyHand"
+            alpha:attachBone="mixamorig:RightHand"
+            alpha:transform="Transform3D(0,0.115,0,0,180,90,0.4,0.4,0.4)">
+            <Script alpha:src="res://scripts/EnemyWeapon.gsrc"/>
+        </NodeObject>
+        <!-- Colliders on bones: they follow the animation and never block anyone (triggers). A bullet that touches one gets OnCollisionEnter / OnTriggerEnter
+             with this node; Bullet.gs finds the character it belongs to. Tune radius / height / center in bone space with draw-colliders = true in engine_config.toml. -->
+        <Collision3D alpha:name="HeadCollider" alpha:attachBone="mixamorig:Head">
+            <SphereCollider3D alpha:radius="0.12" alpha:center="0,0.1,0" alpha:trigger="true" alpha:layer="head" alpha:mask="projectile"/>
+        </Collision3D>
+        <Collision3D alpha:name="BodyCollider" alpha:attachBone="mixamorig:Spine2">
+            <CapsuleCollider3D alpha:radius="0.30" alpha:height="1.0" alpha:center="0,-0.1,0" alpha:trigger="true" alpha:layer="hitbox" alpha:mask="projectile"/>
+        </Collision3D>
+    </Character3D>
+</AlphaPrefab>

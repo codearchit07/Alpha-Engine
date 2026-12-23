@@ -1,0 +1,24 @@
+[fire_green]
+# One puff of green flame: Molotov.gs emits it at random points of the burning pool every few hundredths of a second. Sprite: assets/fire_blob.png.
+Texture = "fire_blob.png"
+Additive = true            # flames glow instead of covering
+DepthTest = true
+CountMin = 2
+CountMax = 3
+LifeMin = 0.45
+LifeMax = 0.85
+ScaleMin = 0.45
+ScaleMax = 0.80
+ScaleEnd = 0.25            # a flame shrinks as it rises
+SpeedMin = 0.3
+SpeedMax = 1.0
+Spread = 25.0
+Gravity = -2.2             # negative: the flames rise
+Drag = 0.8
+SpinMin = -60.0
+SpinMax = 60.0
+ColorA = [0.15, 0.85, 0.10]
+ColorB = [0.65, 1.00, 0.25]
+AlphaStart = 0.85
+AlphaEnd = 0.0
+Radius = 0.10

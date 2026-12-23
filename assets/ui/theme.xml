@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The look of the game's UI as named tokens (this is game_ui/GameTheme.h as data): any colour attribute may say alpha:bgColor="@color/accent",
+  any dimension attribute alpha:cornerRadius="@dimen/radiusButton". Colours are #RRGGBB or #AARRGGBB (alpha FIRST, like Android).
+  1 dp = 2 AU (Alpha Units, core/Dp.h).
+-->
+<Theme xmlns:alpha="http://schemas.alphaengine.dev/ui">
+    <!-- Surfaces -->
+    <Color alpha:name="glass"     alpha:value="#940B1220"/>   <!-- HUD buttons, floating controls (alpha 0.58) -->
+    <Color alpha:name="glassHi"   alpha:value="#B8241522"/>   <!-- pressed / hover (0.72) -->
+    <Color alpha:name="panelTop"  alpha:value="#F51A0F1C"/>   <!-- overlay panels, gradient top (0.96) -->
+    <Color alpha:name="panelBot"  alpha:value="#F50A0610"/>
+    <Color alpha:name="card"      alpha:value="#0BFFFFFF"/>   <!-- rows inside a panel (0.045) -->
+    <!-- Lines -->
+    <Color alpha:name="stroke"    alpha:value="#29FFFFFF"/>   <!-- 0.16 -->
+    <Color alpha:name="strokeHi"  alpha:value="#61FFFFFF"/>   <!-- 0.38 -->
+    <!-- Accents: hot orange -> crimson -->
+    <Color alpha:name="accent"    alpha:value="#FF7A1A"/>
+    <Color alpha:name="accentAlt" alpha:value="#FF2E63"/>
+    <Color alpha:name="gold"      alpha:value="#FFC93C"/>
+    <Color alpha:name="success"   alpha:value="#34D399"/>
+    <Color alpha:name="warn"      alpha:value="#FBBF24"/>
+    <Color alpha:name="danger"    alpha:value="#FF3B5C"/>
+    <!-- Text -->
+    <Color alpha:name="text"      alpha:value="#F1F5F9"/>
+    <Color alpha:name="textDim"   alpha:value="#9AA3B8"/>
+    <!-- Metrics -->
+    <Dimen alpha:name="radiusButton" alpha:value="0dp"/>
+    <Dimen alpha:name="radiusPanel"  alpha:value="0dp"/>
+    <Dimen alpha:name="stroke"       alpha:value="1dp"/>
+</Theme>

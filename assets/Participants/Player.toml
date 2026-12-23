@@ -1,0 +1,7 @@
+[ParticipantData]
+
+Order = 0
+Team = 1
+Character = "soldier"
+Pos = [0.0, 0.0, 0.0]
+Yaw = 0.0

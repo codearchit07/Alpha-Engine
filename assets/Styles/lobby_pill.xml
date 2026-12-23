@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lobby pill (game mode, invite code, wallet): dark glass slab, slanted ends, orange rim. -->
+<style>
+    <text color="#F1F5F9"/>
+    <vector width="300au" height="48au" viewportWidth="300" viewportHeight="48" quality="2">
+        <path pathData="M10,1.5 L298.5,1.5 L290,46.5 L1.5,46.5 Z" fillColor="#B30B1220" strokeColor="#99FF8C33" strokeWidth="2"/>
+    </vector>
+</style>

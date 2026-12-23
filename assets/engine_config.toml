@@ -1,0 +1,196 @@
+# The engine's own settings (renderer, shadows, post-process, UI scale, debug switches). Nothing about the game lives here:
+# characters, weapons and cameras are data (Characters/*.toml, Weapons/*.toml, Cameras/*.toml), the character / camera numbers are
+# alpha: attributes in the scene and prefab XML, and behaviour is G# scripts. Every key is optional (the engine has a default for each).
+
+[Main]
+Scene = Lobby          # the first scene: assets/Scenes/Lobby.toml says where its file is (File)
+
+[Debug]
+draw-colliders = false  # draw the wireframe of every collider of every object in the scene (green box, cyan sphere, orange capsule, purple mesh bounds, yellow trigger)
+showFps = true
+showProfiler = false   # the profiler box (top left of the match HUD); Settings > Show Profiler turns it on
+showHp = true
+shadowDebug = false
+
+[Physics]
+# The most steps ONE collision resolution may take: every bounce of the swept slide and every depenetration pass counts one. At the limit the
+# move ends where it stands (one skin clear of the last surface, never inside it) and the rest is dropped, so reaching it can not push the
+# body anywhere new. 4 resolves a corner of two walls with room to spare; lower = cheaper, higher = more exact in a crowd of surfaces. 1..16.
+collisionSteps = 4
+
+[Render]
+# Look: a vivid, crisp mobile battle-royale picture (Free Fire / BGMI): slightly saturated warm colour, light bloom, sharpened upscale from 0.8x, soft vignette, light haze.
+# Speed knobs, if a device struggles: resolutionScale 0.7, [Shadow] resolution 512 / updateEvery 3. Bloom is off by default (Graphics): it adds blur passes.
+shadowEnabled = true
+skyboxEnabled = true
+fxaaEnabled = true
+msaa = 0
+resolutionScale = 0.85   # the 3D scene is drawn at this fraction of the screen (the UI stays full-res); 1.0 = native, no blur
+maxTextureSize = 512
+compressedTextures = true   # opaque model textures are uploaded as ETC2 RGB8: 1/8 of the texture memory traffic (OpenGL ES 3.0). Encoded once, cached on disk (first launch is slower). false = plain RGBA8
+lodEnabled = true
+lodDistance = 40
+lodCell = 0.35
+drawDistance = 500          # 0 = unlimited
+depthPrepass = false         # a depth-only pass over the visible static chunks first, then the scene shader runs only on what is really visible (a house interior shaded every wall layer before); Settings > Depth pre-pass to A/B it
+sortOpaque = true           # draw the visible static chunks nearest-first (early depth test kills what is behind a near wall); Settings > Nearest-first chunk order to A/B it
+animLod = false             # distance-based animation update rate: true = far characters are animated every 2nd / 6th frame (or frozen); false = every animated node, every frame. It never changes the playback SPEED, only how often the pose is refreshed
+animLodFull = 20            # m: every frame inside this range (animLod = true)
+animLodHalf = 50            # m: every 2nd frame up to here
+animLodLow  = 100           # m: every 6th frame up to here; beyond it the pose is frozen
+profile = "balanced"        # the rendering profile applied over the values here at start-up: "low", "balanced", "high" (the [Profile...] tables below; Debug & Settings can switch it live)
+dynamicResolution = false    # the 3D scene resolution follows the GPU load so the frame rate holds targetFps (the HUD stays full-res)
+targetFps = 60              # the frame rate dynamicResolution aims for
+minResolutionScale = 0.85    # dynamicResolution never goes below this fraction of the screen
+maxResolutionScale = 1.0    # ... nor above this
+maxFramesInFlight = 2       # frames the GPU may still be working on when the CPU starts a new one (a fence per frame): the queue IS the input lag with vsync off. 1 = lowest lag (some GPU idle), 2 = balanced, 0 = unlimited
+shaderVariants = true        # the scene shader is also built as lean variants: static opaque chunks (no skinning / instancing / specular / discard) and vegetation (alpha test first, no specular); false = one shader for everything
+shadowFilterTaps = 1        # 1 = the shader's PCF as set by [Shadow] pcfRadius; 0 = one bilinear tap everywhere (cheapest)
+cullMinAngle = 0.002        # rad: a chunk whose bounding sphere subtends less than this (~2 px of radius) is not drawn; 0 = off
+
+[Shadow]
+enabled = true
+resolution = 1024   # near shadow map, texels per side. 4096 was 16.7 Mpx written per pass and a 64 MB depth map sampled by every pixel: the whole GPU budget on a phone. 1024 over radius 44 = 8.6 cm per texel; try 1536 / 2048 if you need it sharper (profiler: GPU sh / Fill / Tex touched)
+strength = 0.85
+bias = 0
+# Cascaded shadow map: three maps around the player, each wider than the last (near = crisp, mid, far = coarse). The shader uses the
+# nearest one that covers a pixel and cross-fades at the borders; the farthest fades out at its rim. radius / midRadius / farRadius are half-extents in
+# metres (<= 0 turns that cascade off), *Resolution is texels per side, *Bias is in metres. The mid map follows the same cadence; the far map (static casters only) re-renders when the player has walked a fifth of its radius.
+radius = 10
+pcfRadius = 0
+updateEvery = 1
+midRadius = 0   # 0 = no mid cascade. 44 / 60 / 75 m were three maps over nearly the same area: one extra shadow pass for 16 m more. Set 60+ and the Mid shadows switch (Settings) to try it
+midResolution = 512
+midBias = 0
+farRadius = 40
+farResolution = 256   # rendered rarely now (when you walk a fifth of farRadius from where it was drawn), so a finer map costs nothing per frame
+farBias = 0
+
+[Graphics]
+exposure = 1.20
+gamma = 2.57
+fogDensity = 0.0028
+fogColor = [0.70, 0.80, 0.92]
+bloom = 0   # off: the blur passes cost GPU on every frame; 1 turns on the Free Fire style glow (bloomIntensity ...)
+bloomIntensity = 0.14
+bloomThreshold = 0.9
+bloomSoftKnee = 0.2
+bloomRadius = 0.6
+vignette = 0.0
+chromatic = 0.0
+grain = 0.0
+sharpen = 0.0
+hemiStrength = 0.65
+groundTint = [0.59, 0.54, 0.42]
+wrap = 0.15
+# Distance-based texture quality: beyond texLodStart metres from the camera (3 m: a house is 5-30 m) the texture mip level rises (a LOD bias: far surfaces read smaller, cache-friendly
+# mips), reaching +texLodBias levels texLodRange metres further. Each level reads a quarter of the texels. texLod = false (or texLodBias = 0) = off.
+texLod = true
+texLodStart = 3
+texLodRange = 200
+texLodBias = 4
+specPower = 40
+specStrength = 0.0
+fresnel = 0.0
+# PBR surface defaults (scene.fs: Cook-Torrance GGX, Schlick Fresnel, energy-conserving diffuse, sky/ground reflected as the ambient specular):
+# roughness 0.2 glossy .. 1 matte, metallic 0 dielectric .. 1 metal, pbrSpecular scales the reflection (0 = diffuse only). Raise roughness if it looks too shiny.
+pbrRoughness = 0.7
+pbrMetallic = 0.0
+pbrSpecular = 1.0
+saturation = 1.15
+contrast = 1.06
+colorGrade = [1.02, 1.0, 0.97]
+fogHeightFalloff = 0.02
+fogSunScatter = 0.12
+groundDetail = 0.12
+groundDetailScale = 0.45
+dither = 1.0
+skyHaze = 0.3
+skySunSize = 1.0
+skySunGlow = 0.25
+
+[Ui]
+referenceWidth = 1020
+referenceHeight = 700
+scaleToScreen = true
+scaleMode = fit           # fit | width | height
+
+
+# ── Vegetation: drawn instanced (GPU instancing), not baked into the static chunks ───────────────────────────────────────────────────────────
+# A node whose model has an alpha-tested material (leaves, grass), stands upright (yaw only) and has a uniform scale is an instance: per-instance
+# culling, distance density (the share of instances kept falls from 100 % at fullDistance to minDensity at the draw limit), a simplified far
+# model beyond lodDistance, and no shadow unless it is a tall model (shadows). GL_EXT_instanced_arrays / ES 3 is needed, else it is baked as before.
+[Foliage]
+enabled = true
+instancing = true           # false: vegetation is baked into the static chunks like any other prop
+lodDistance = 50            # m: beyond this an instance draws its simplified model
+fullDistance = 35           # m: every instance is drawn inside this range
+smallDistance = 60          # m: draw limit of small plants (grass, flowers, pebbles: bound radius < 1.2 m)
+midDistance = 100           # m: draw limit of bushes and plants (bound radius < 3 m)
+treeDistance = 220          # m: draw limit of trees and anything bigger
+minDensity = 0.25           # share of instances kept at the draw limit
+shadows = false              # tall vegetation casts shadows from a very coarse model; small plants never do
+shadowMinHeight = 2.5       # m: shorter models cast no shadow
+shadowMaxCascade = 120      # m: shadow cascades wider than this do not draw the vegetation shadows
+
+# ── Rendering profiles ───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+# Each table lists only the keys it changes (numbers; booleans as true / false). Keys: resolutionScale maxTextureSize* shadowEnabled shadowRadius
+# shadowMidRadius shadowFarRadius shadowUpdateEvery shadowPcfRadius shadowFilterTaps lodDistance lodCell* drawDistance depthPrepass sortOpaque animLod
+# dynamicResolution targetFps maxFramesInFlight foliageEnabled foliageInstancing foliageLodDistance foliageFullDistance foliageSmallDistance
+# foliageMidDistance foliageTreeDistance foliageMinDensity foliageShadows        (* = read at start-up only: needs a restart)
+[ProfileLow]
+resolutionScale = 0.85
+maxTextureSize = 512
+shadowRadius = 20
+shadowMidRadius = 45
+shadowFarRadius = 60
+shadowUpdateEvery = 1
+shadowFilterTaps = 0
+lodDistance = 22
+drawDistance = 500
+depthPrepass = false
+dynamicResolution = true
+targetFps = 60
+foliageFullDistance = 20
+foliageSmallDistance = 35
+foliageMidDistance = 60
+foliageTreeDistance = 130
+foliageMinDensity = 0.2
+foliageShadows = false
+
+[ProfileBalanced]
+resolutionScale = 0.85
+depthPrepass = false          # the opaque chunk shader has no discard now: early depth / hidden-surface removal works without a second geometry pass
+shadowRadius = 20
+shadowMidRadius = 45
+shadowFarRadius = 60
+shadowUpdateEvery = 1
+shadowFilterTaps = 1
+lodDistance = 30
+drawDistance = 500
+dynamicResolution = false
+targetFps = 60
+foliageFullDistance = 35
+foliageSmallDistance = 60
+foliageMidDistance = 100
+foliageTreeDistance = 220
+foliageMinDensity = 0.25
+foliageShadows = false
+
+[ProfileHigh]
+resolutionScale = 1.0
+maxTextureSize = 1024
+shadowRadius = 50
+shadowMidRadius = 70
+shadowFarRadius = 90
+shadowUpdateEvery = 1
+shadowFilterTaps = 1
+lodDistance = 45
+drawDistance = 0
+dynamicResolution = false
+foliageFullDistance = 50
+foliageSmallDistance = 90
+foliageMidDistance = 150
+foliageTreeDistance = 300
+foliageMinDensity = 0.4
+foliageShadows = true

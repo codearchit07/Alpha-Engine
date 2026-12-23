@@ -1,0 +1,25 @@
+# The script-side declarations of the native classes, in compile order (bases first).
+# One file per native class, next to its C++ side:  cpp/nodes/Nodes.h (the struct)  +  cpp/Runtime/<Type>Bindings.*  +
+# cpp/Runtime/Binding.cpp (Bind_<Type>).  Static services (Scene, Game, Physics, Anim ...) are declared by the engine itself.
+Vector3.gs
+Mathf.gs
+SceneMode.gs
+Transform.gs
+NodeObject.gs
+Node3D.gs
+ForceMode.gs
+CollisionInfo.gs
+PhysicsMaterial.gs
+Bounds.gs
+Mesh3D.gs
+Collision3D.gs
+StaticBody3D.gs
+Cube3D.gs
+Capsule3D.gs
+Character3D.gs
+Camera3D.gs
+Light3D.gs
+Line3D.gs
+NodeScript.gs
+DataObject.gs
+Assets.gs

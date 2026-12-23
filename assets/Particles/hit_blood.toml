@@ -1,0 +1,26 @@
+[hit_blood]
+# Green blood where a shot lands on an enemy: spawned together with hit_leaf (Bullet.gs, [Export] hit.effect2). Sprite: assets/hit_blood.png.
+# Big and bright on purpose (it has to read against a dark enemy and a dark wall within 0.3 s), and drawn without the depth test so it is never
+# swallowed by the body it came out of.
+Texture = "hit_blood.png"
+Additive = false
+DepthTest = false
+CountMin = 14
+CountMax = 22
+LifeMin = 0.25
+LifeMax = 0.40
+ScaleMin = 0.08
+ScaleMax = 0.16
+ScaleEnd = 0.6
+SpeedMin = 0.2
+SpeedMax = 0.7
+Spread = 30.0
+Gravity = 9.0              # blood drops fall
+Drag = 2.5
+SpinMin = -240.0
+SpinMax = 240.0
+ColorA = [0.20, 0.95, 0.10]
+ColorB = [0.50, 1.00, 0.25]
+AlphaStart = 1.0
+AlphaEnd = 0.0
+Radius = 0.04

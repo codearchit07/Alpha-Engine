@@ -1,0 +1,6 @@
+[ScopeData]
+# a medium optic
+Label = "4X"
+Zoom = 4.0
+Overlay = "ui/ui_Scope_4x.png"
+HideCrosshair = true

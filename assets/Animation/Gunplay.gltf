@@ -1,0 +1,3947 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "fbx2glb (pure C++, ufbx reader)"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "",
+      "scale": [
+        0.01,
+        0.01,
+        0.01
+      ],
+      "children": [
+        1
+      ]
+    },
+    {
+      "name": "mixamorig9:Hips",
+      "translation": [
+        0,
+        95.926199999999994,
+        0
+      ],
+      "children": [
+        2,
+        56,
+        61
+      ]
+    },
+    {
+      "name": "mixamorig9:Spine",
+      "translation": [
+        0,
+        10.547000000000001,
+        -1.0046999999999999
+      ],
+      "rotation": [
+        -0.047468200000000002,
+        0,
+        0,
+        0.99887300000000001
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "mixamorig9:Spine1",
+      "translation": [
+        0,
+        12.3606,
+        0
+      ],
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "mixamorig9:Spine2",
+      "translation": [
+        0,
+        14.126300000000001,
+        0
+      ],
+      "children": [
+        5,
+        8,
+        32
+      ]
+    },
+    {
+      "name": "mixamorig9:Neck",
+      "translation": [
+        0,
+        15.892099999999999,
+        0
+      ],
+      "rotation": [
+        0.047468200000000002,
+        0,
+        0,
+        0.99887300000000001
+      ],
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "mixamorig9:Head",
+      "translation": [
+        0,
+        6.5942999999999996,
+        1.9849000000000001
+      ],
+      "children": [
+        7
+      ]
+    },
+    {
+      "name": "mixamorig9:HeadTop_End",
+      "translation": [
+        0,
+        22.577500000000001,
+        6.7960000000000003
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftShoulder",
+      "translation": [
+        6.9145000000000003,
+        14.070499999999999,
+        -0.18010000000000001
+      ],
+      "rotation": [
+        0.55152599999999996,
+        0.438809,
+        -0.56583899999999998,
+        0.42789300000000002
+      ],
+      "children": [
+        9
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftArm",
+      "translation": [
+        0,
+        14.454599999999999,
+        0
+      ],
+      "rotation": [
+        -0.12537200000000001,
+        0.0049556899999999996,
+        0.0122028,
+        0.99202199999999996
+      ],
+      "children": [
+        10
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftForeArm",
+      "translation": [
+        0,
+        27.398199999999999,
+        0
+      ],
+      "rotation": [
+        -5.0268999999999999e-16,
+        -0.00266986,
+        -1.5527899999999999e-17,
+        0.999996
+      ],
+      "children": [
+        11
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHand",
+      "translation": [
+        0,
+        21.339600000000001,
+        0
+      ],
+      "rotation": [
+        0.0066398300000000002,
+        0.037339700000000003,
+        -0.054738200000000001,
+        0.99778
+      ],
+      "children": [
+        12,
+        16,
+        20,
+        24,
+        28
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandThumb1",
+      "translation": [
+        -2.9676,
+        3.1644000000000001,
+        1.4025000000000001
+      ],
+      "rotation": [
+        0.210869,
+        0.084675,
+        0.21138100000000001,
+        0.95062199999999997
+      ],
+      "children": [
+        13
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandThumb2",
+      "translation": [
+        -0.65300000000000002,
+        3.5884999999999998,
+        0
+      ],
+      "rotation": [
+        0.00040619700000000001,
+        -0.00428847,
+        0.085458900000000004,
+        0.996332
+      ],
+      "children": [
+        14
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandThumb3",
+      "translation": [
+        -0.028799999999999999,
+        3.2458999999999998,
+        0
+      ],
+      "rotation": [
+        -0.00063168199999999995,
+        -0.0047953800000000001,
+        0.13938900000000001,
+        0.99022600000000005
+      ],
+      "children": [
+        15
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandThumb4",
+      "translation": [
+        0.68179999999999996,
+        2.4557000000000002,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandIndex1",
+      "translation": [
+        -3.4952999999999999,
+        9.5722000000000005,
+        0.115
+      ],
+      "rotation": [
+        -0.0086675399999999996,
+        -0.00025915299999999998,
+        0.057065400000000002,
+        0.99833300000000003
+      ],
+      "children": [
+        17
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandIndex2",
+      "translation": [
+        0.0178,
+        3.4028,
+        0
+      ],
+      "rotation": [
+        4.4492099999999998e-08,
+        5.2476499999999998e-05,
+        -0.0043830800000000001,
+        0.99999000000000005
+      ],
+      "children": [
+        18
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandIndex3",
+      "translation": [
+        -0.0111,
+        3.1398000000000001,
+        0
+      ],
+      "rotation": [
+        -7.0269799999999996e-08,
+        2.3512200000000002e-05,
+        0.00054659999999999995,
+        1
+      ],
+      "children": [
+        19
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandIndex4",
+      "translation": [
+        -0.0067000000000000002,
+        2.7435999999999998,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandMiddle1",
+      "translation": [
+        -1.0944,
+        10.003399999999999,
+        -0.17449999999999999
+      ],
+      "rotation": [
+        -0.0086742199999999998,
+        -0.00012984800000000001,
+        0.0571744,
+        0.99832699999999996
+      ],
+      "children": [
+        21
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandMiddle2",
+      "translation": [
+        0.0189,
+        3.4668999999999999,
+        0
+      ],
+      "rotation": [
+        2.4007699999999999e-08,
+        4.8404800000000001e-05,
+        -0.0049554999999999998,
+        0.99998799999999999
+      ],
+      "children": [
+        22
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandMiddle3",
+      "translation": [
+        -0.014800000000000001,
+        3.3187000000000002,
+        0
+      ],
+      "rotation": [
+        -2.59041e-07,
+        8.8406399999999994e-05,
+        0.0015294499999999999,
+        0.99999899999999997
+      ],
+      "children": [
+        23
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandMiddle4",
+      "translation": [
+        -0.0041000000000000003,
+        2.9272,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandRing1",
+      "translation": [
+        1.1504000000000001,
+        10.1853,
+        -0.23169999999999999
+      ],
+      "rotation": [
+        -0.0083528100000000004,
+        -0.0059542600000000003,
+        0.053680100000000001,
+        0.99850499999999998
+      ],
+      "children": [
+        25
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandRing2",
+      "translation": [
+        -0.0047999999999999996,
+        2.9142000000000001,
+        0
+      ],
+      "rotation": [
+        2.7216999999999998e-07,
+        -9.1146300000000005e-05,
+        -0.0013389700000000001,
+        0.99999899999999997
+      ],
+      "children": [
+        26
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandRing3",
+      "translation": [
+        -0.011900000000000001,
+        2.7513999999999998,
+        0
+      ],
+      "rotation": [
+        -2.90461e-07,
+        -0.00019686399999999999,
+        0.0058004500000000004,
+        0.99998299999999996
+      ],
+      "children": [
+        27
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandRing4",
+      "translation": [
+        0.0167,
+        2.2951999999999999,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandPinky1",
+      "translation": [
+        3.4394,
+        9.1367999999999991,
+        -0.00059999999999999995
+      ],
+      "rotation": [
+        -0.0084516999999999995,
+        -0.0042537599999999997,
+        0.054896100000000003,
+        0.99844699999999997
+      ],
+      "children": [
+        29
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandPinky2",
+      "translation": [
+        0.0020999999999999999,
+        2.5701000000000001,
+        0
+      ],
+      "rotation": [
+        5.8728700000000004e-07,
+        -0.00021643500000000001,
+        -0.00353054,
+        0.99999400000000005
+      ],
+      "children": [
+        30
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandPinky3",
+      "translation": [
+        -0.014500000000000001,
+        2.3222,
+        0
+      ],
+      "rotation": [
+        -1.2729399999999999e-08,
+        -4.3558900000000001e-05,
+        0.0065361799999999999,
+        0.99997899999999995
+      ],
+      "children": [
+        31
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftHandPinky4",
+      "translation": [
+        0.0124,
+        1.8159000000000001,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:RightShoulder",
+      "translation": [
+        -6.9145000000000003,
+        14.0692,
+        -0.1671
+      ],
+      "rotation": [
+        0.552095,
+        -0.438365,
+        0.56535800000000003,
+        0.42825000000000002
+      ],
+      "children": [
+        33
+      ]
+    },
+    {
+      "name": "mixamorig9:RightArm",
+      "translation": [
+        0,
+        14.454599999999999,
+        0
+      ],
+      "rotation": [
+        -0.12545700000000001,
+        -0.0048871000000000001,
+        -0.0112698,
+        0.99202299999999999
+      ],
+      "children": [
+        34
+      ]
+    },
+    {
+      "name": "mixamorig9:RightForeArm",
+      "translation": [
+        0,
+        27.395600000000002,
+        0
+      ],
+      "rotation": [
+        3.2480099999999999e-16,
+        0.0024428499999999999,
+        5.2465400000000001e-17,
+        0.99999700000000002
+      ],
+      "children": [
+        35
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHand",
+      "translation": [
+        0,
+        21.327000000000002,
+        0
+      ],
+      "rotation": [
+        0.013079,
+        -0.038521100000000003,
+        0.049571999999999998,
+        0.997942
+      ],
+      "children": [
+        36,
+        40,
+        44,
+        48,
+        52
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandThumb1",
+      "translation": [
+        2.9668999999999999,
+        3.0655000000000001,
+        1.3387
+      ],
+      "rotation": [
+        0.20380999999999999,
+        -0.086189500000000002,
+        -0.20919499999999999,
+        0.95250699999999999
+      ],
+      "children": [
+        37
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandThumb2",
+      "translation": [
+        0.624,
+        3.5221,
+        0
+      ],
+      "rotation": [
+        0.00019446000000000001,
+        0.00316767,
+        -0.113788,
+        0.99350000000000005
+      ],
+      "children": [
+        38
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandThumb3",
+      "translation": [
+        -0.17730000000000001,
+        3.3597000000000001,
+        0
+      ],
+      "rotation": [
+        -0.00012715299999999999,
+        0.00119943,
+        -0.0528678,
+        0.99860099999999996
+      ],
+      "children": [
+        39
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandThumb4",
+      "translation": [
+        -0.44669999999999999,
+        2.7945000000000002,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandIndex1",
+      "translation": [
+        3.6055999999999999,
+        9.8737999999999992,
+        0.13200000000000001
+      ],
+      "rotation": [
+        -0.0149494,
+        0.00064613300000000002,
+        -0.051707900000000001,
+        0.99855000000000005
+      ],
+      "children": [
+        41
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandIndex2",
+      "translation": [
+        -0.017500000000000002,
+        3.2763,
+        0
+      ],
+      "rotation": [
+        1.04076e-07,
+        -8.1533999999999996e-05,
+        0.00406486,
+        0.99999199999999999
+      ],
+      "children": [
+        42
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandIndex3",
+      "translation": [
+        0.0086,
+        3.0842000000000001,
+        0
+      ],
+      "rotation": [
+        4.8832600000000003e-08,
+        1.5772899999999999e-05,
+        0.00030758000000000001,
+        1
+      ],
+      "children": [
+        43
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandIndex4",
+      "translation": [
+        0.0088999999999999999,
+        2.6149,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandMiddle1",
+      "translation": [
+        1.0054000000000001,
+        10.212300000000001,
+        -0.30719999999999997
+      ],
+      "rotation": [
+        -0.0149052,
+        0.0015794299999999999,
+        -0.050707599999999999,
+        0.99860099999999996
+      ],
+      "children": [
+        45
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandMiddle2",
+      "translation": [
+        -0.0117,
+        3.5343,
+        0
+      ],
+      "rotation": [
+        4.92625e-09,
+        1.8143800000000001e-05,
+        0.0035819100000000002,
+        0.99999400000000005
+      ],
+      "children": [
+        46
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandMiddle3",
+      "translation": [
+        0.0124,
+        3.2179000000000002,
+        0
+      ],
+      "rotation": [
+        -1.24304e-07,
+        -6.8892499999999998e-05,
+        -0.0020490999999999999,
+        0.99999800000000005
+      ],
+      "children": [
+        47
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandMiddle4",
+      "translation": [
+        -0.00069999999999999999,
+        2.8597000000000001,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandRing1",
+      "translation": [
+        -1.1857,
+        10.210800000000001,
+        -0.20230000000000001
+      ],
+      "rotation": [
+        -0.0146406,
+        0.0068726500000000001,
+        -0.048655200000000003,
+        0.99868500000000004
+      ],
+      "children": [
+        49
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandRing2",
+      "translation": [
+        0.0028,
+        2.9289999999999998,
+        0
+      ],
+      "rotation": [
+        1.3342299999999999e-07,
+        6.18752e-05,
+        0.0012003599999999999,
+        0.99999899999999997
+      ],
+      "children": [
+        50
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandRing3",
+      "translation": [
+        0.0091999999999999998,
+        2.7408000000000001,
+        0
+      ],
+      "rotation": [
+        -7.8839499999999996e-08,
+        8.9462200000000005e-05,
+        -0.0042379200000000001,
+        0.99999099999999996
+      ],
+      "children": [
+        51
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandRing4",
+      "translation": [
+        -0.012,
+        2.3441000000000001,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandPinky1",
+      "translation": [
+        -3.4253,
+        8.8619000000000003,
+        0.0091000000000000004
+      ],
+      "rotation": [
+        -0.014798,
+        0.0038595700000000001,
+        -0.051093800000000002,
+        0.99857700000000005
+      ],
+      "children": [
+        53
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandPinky2",
+      "translation": [
+        -0.0112,
+        2.7890000000000001,
+        0
+      ],
+      "rotation": [
+        2.0043100000000002e-08,
+        4.4116699999999997e-05,
+        0.0044700599999999997,
+        0.99999000000000005
+      ],
+      "children": [
+        54
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandPinky3",
+      "translation": [
+        0.011599999999999999,
+        2.3555999999999999,
+        0
+      ],
+      "rotation": [
+        -3.2061499999999999e-07,
+        -0.000135468,
+        -0.0025576700000000002,
+        0.99999700000000002
+      ],
+      "children": [
+        55
+      ]
+    },
+    {
+      "name": "mixamorig9:RightHandPinky4",
+      "translation": [
+        -0.00040000000000000002,
+        2.0948000000000002,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftUpLeg",
+      "translation": [
+        8.9268999999999998,
+        -5.8765000000000001,
+        0.081600000000000006
+      ],
+      "rotation": [
+        0.0034834100000000002,
+        0.041486599999999998,
+        -0.99909700000000001,
+        0.0085374100000000005
+      ],
+      "children": [
+        57
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftLeg",
+      "translation": [
+        0,
+        41.070500000000003,
+        0
+      ],
+      "rotation": [
+        0.0056896799999999999,
+        -0.000102954,
+        -0.018091699999999999,
+        0.99982000000000004
+      ],
+      "children": [
+        58
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftFoot",
+      "translation": [
+        0,
+        37.689399999999999,
+        0
+      ],
+      "rotation": [
+        0.51662799999999998,
+        -0.065702399999999994,
+        0.0832537,
+        0.84961600000000004
+      ],
+      "children": [
+        59
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftToeBase",
+      "translation": [
+        0,
+        19.417300000000001,
+        0
+      ],
+      "rotation": [
+        0.29251100000000002,
+        -0.032857499999999998,
+        0.0100573,
+        0.95564499999999997
+      ],
+      "children": [
+        60
+      ]
+    },
+    {
+      "name": "mixamorig9:LeftToe_End",
+      "translation": [
+        0,
+        7.9322999999999997,
+        0
+      ]
+    },
+    {
+      "name": "mixamorig9:RightUpLeg",
+      "translation": [
+        -8.9268999999999998,
+        -5.8765000000000001,
+        0.1196
+      ],
+      "rotation": [
+        0.0036076599999999999,
+        -0.042979400000000001,
+        0.99903299999999995,
+        0.0085251500000000004
+      ],
+      "children": [
+        62
+      ]
+    },
+    {
+      "name": "mixamorig9:RightLeg",
+      "translation": [
+        0,
+        41.0809,
+        0
+      ],
+      "rotation": [
+        0.0021865399999999998,
+        3.9590099999999999e-05,
+        0.018103299999999999,
+        0.999834
+      ],
+      "children": [
+        63
+      ]
+    },
+    {
+      "name": "mixamorig9:RightFoot",
+      "translation": [
+        0,
+        37.718400000000003,
+        0
+      ],
+      "rotation": [
+        0.52537199999999995,
+        0.063001699999999994,
+        -0.082766500000000007,
+        0.84449099999999999
+      ],
+      "children": [
+        64
+      ]
+    },
+    {
+      "name": "mixamorig9:RightToeBase",
+      "translation": [
+        0,
+        19.759899999999998,
+        0
+      ],
+      "rotation": [
+        0.28742800000000002,
+        0.038069800000000001,
+        -0.0114343,
+        0.95697699999999997
+      ],
+      "children": [
+        65
+      ]
+    },
+    {
+      "name": "mixamorig9:RightToe_End",
+      "translation": [
+        0,
+        7.9370000000000003,
+        0
+      ]
+    }
+  ],
+  "meshes": [],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 7,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 4,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 4,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5126,
+      "count": 4,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 15,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 16,
+      "componentType": 5126,
+      "count": 6,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 17,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 18,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 19,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 20,
+      "componentType": 5126,
+      "count": 6,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 21,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 22,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 23,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 24,
+      "componentType": 5126,
+      "count": 6,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 25,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 26,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 27,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 28,
+      "componentType": 5126,
+      "count": 6,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 29,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 30,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 31,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 32,
+      "componentType": 5126,
+      "count": 7,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 33,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 34,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 35,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 36,
+      "componentType": 5126,
+      "count": 7,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 37,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 38,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 39,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 40,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 41,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 42,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 43,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 44,
+      "componentType": 5126,
+      "count": 7,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 45,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 46,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 47,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 48,
+      "componentType": 5126,
+      "count": 6,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 49,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 50,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 51,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 52,
+      "componentType": 5126,
+      "count": 7,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 53,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 54,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 55,
+      "componentType": 5126,
+      "count": 7,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 56,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 57,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 58,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 59,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 60,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 61,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 62,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 63,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 64,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 65,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 66,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 67,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 68,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 69,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 70,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 71,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 72,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 73,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 74,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 75,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 76,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 77,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 78,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 79,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 80,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 81,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 82,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 83,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 84,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 85,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 86,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 87,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 88,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 89,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 90,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 91,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 92,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 93,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 94,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 95,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 96,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 97,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 98,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 99,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 100,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 101,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 102,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 103,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 104,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 105,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 106,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 107,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 108,
+      "componentType": 5126,
+      "count": 6,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 109,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 110,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 111,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 112,
+      "componentType": 5126,
+      "count": 6,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 113,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 114,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 115,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 116,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 117,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 118,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 119,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 120,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 121,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 122,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 123,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 124,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 125,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 126,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 127,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 128,
+      "componentType": 5126,
+      "count": 6,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 129,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 130,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 131,
+      "componentType": 5126,
+      "count": 6,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 132,
+      "componentType": 5126,
+      "count": 4,
+      "type": "SCALAR",
+      "min": [
+        0
+      ],
+      "max": [
+        0.20000000000000001
+      ]
+    },
+    {
+      "bufferView": 133,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 134,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 135,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 28
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 112,
+      "byteLength": 112
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 224,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 308,
+      "byteLength": 16
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 324,
+      "byteLength": 48
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 372,
+      "byteLength": 64
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 436,
+      "byteLength": 48
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 484,
+      "byteLength": 16
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 500,
+      "byteLength": 48
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 548,
+      "byteLength": 64
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 612,
+      "byteLength": 48
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 660,
+      "byteLength": 16
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 676,
+      "byteLength": 48
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 724,
+      "byteLength": 64
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 788,
+      "byteLength": 48
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 836,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 860,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 932,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1028,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1100,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1124,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1196,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1292,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1364,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1388,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1460,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1556,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1628,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1652,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1724,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1820,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1892,
+      "byteLength": 28
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1920,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2004,
+      "byteLength": 112
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2116,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2200,
+      "byteLength": 28
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2228,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2312,
+      "byteLength": 112
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2424,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2508,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2528,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2588,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2668,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2728,
+      "byteLength": 28
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2756,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2840,
+      "byteLength": 112
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2952,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3036,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3060,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3132,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3228,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3300,
+      "byteLength": 28
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3328,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3412,
+      "byteLength": 112
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3524,
+      "byteLength": 84
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3608,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3628,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3688,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3768,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3828,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3848,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3908,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3988,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4048,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4068,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4128,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4208,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4268,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4288,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4348,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4428,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4488,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4508,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4568,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4648,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4708,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4728,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4788,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4868,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4928,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4948,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5008,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5088,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5148,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5168,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5228,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5308,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5368,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5388,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5448,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5528,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5588,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5608,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5668,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5748,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5808,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5828,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5888,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5968,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6028,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6048,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6108,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6188,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6248,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6268,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6328,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6408,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6468,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6492,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6564,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6660,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6732,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6756,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6828,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6924,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6996,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7016,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7076,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7156,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7216,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7236,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7296,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7376,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7436,
+      "byteLength": 20
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7456,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7516,
+      "byteLength": 80
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7596,
+      "byteLength": 60
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7656,
+      "byteLength": 24
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7680,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7752,
+      "byteLength": 96
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7848,
+      "byteLength": 72
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7920,
+      "byteLength": 16
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7936,
+      "byteLength": 48
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7984,
+      "byteLength": 64
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8048,
+      "byteLength": 48
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 8096,
+      "uri": "Shoot.bin"
+    }
+  ],
+  "animations": [
+    {
+      "name": "Shoot",
+      "samplers": [
+        {
+          "input": 0,
+          "output": 1,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 0,
+          "output": 2,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 0,
+          "output": 3,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 4,
+          "output": 5,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 4,
+          "output": 6,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 4,
+          "output": 7,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 8,
+          "output": 9,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 8,
+          "output": 10,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 8,
+          "output": 11,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 12,
+          "output": 13,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 12,
+          "output": 14,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 12,
+          "output": 15,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 16,
+          "output": 17,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 16,
+          "output": 18,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 16,
+          "output": 19,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 20,
+          "output": 21,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 20,
+          "output": 22,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 20,
+          "output": 23,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 24,
+          "output": 25,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 24,
+          "output": 26,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 24,
+          "output": 27,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 28,
+          "output": 29,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 28,
+          "output": 30,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 28,
+          "output": 31,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 32,
+          "output": 33,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 32,
+          "output": 34,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 32,
+          "output": 35,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 36,
+          "output": 37,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 36,
+          "output": 38,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 36,
+          "output": 39,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 40,
+          "output": 41,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 40,
+          "output": 42,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 40,
+          "output": 43,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 44,
+          "output": 45,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 44,
+          "output": 46,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 44,
+          "output": 47,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 48,
+          "output": 49,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 48,
+          "output": 50,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 48,
+          "output": 51,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 52,
+          "output": 53,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 52,
+          "output": 54,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 52,
+          "output": 55,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 56,
+          "output": 57,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 56,
+          "output": 58,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 56,
+          "output": 59,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 60,
+          "output": 61,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 60,
+          "output": 62,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 60,
+          "output": 63,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 64,
+          "output": 65,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 64,
+          "output": 66,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 64,
+          "output": 67,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 68,
+          "output": 69,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 68,
+          "output": 70,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 68,
+          "output": 71,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 72,
+          "output": 73,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 72,
+          "output": 74,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 72,
+          "output": 75,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 76,
+          "output": 77,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 76,
+          "output": 78,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 76,
+          "output": 79,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 80,
+          "output": 81,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 80,
+          "output": 82,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 80,
+          "output": 83,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 84,
+          "output": 85,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 84,
+          "output": 86,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 84,
+          "output": 87,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 88,
+          "output": 89,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 88,
+          "output": 90,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 88,
+          "output": 91,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 92,
+          "output": 93,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 92,
+          "output": 94,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 92,
+          "output": 95,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 96,
+          "output": 97,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 96,
+          "output": 98,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 96,
+          "output": 99,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 100,
+          "output": 101,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 100,
+          "output": 102,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 100,
+          "output": 103,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 104,
+          "output": 105,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 104,
+          "output": 106,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 104,
+          "output": 107,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 108,
+          "output": 109,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 108,
+          "output": 110,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 108,
+          "output": 111,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 112,
+          "output": 113,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 112,
+          "output": 114,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 112,
+          "output": 115,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 116,
+          "output": 117,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 116,
+          "output": 118,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 116,
+          "output": 119,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 120,
+          "output": 121,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 120,
+          "output": 122,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 120,
+          "output": 123,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 124,
+          "output": 125,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 124,
+          "output": 126,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 124,
+          "output": 127,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 128,
+          "output": 129,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 128,
+          "output": 130,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 128,
+          "output": 131,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 132,
+          "output": 133,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 132,
+          "output": 134,
+          "interpolation": "LINEAR"
+        },
+        {
+          "input": 132,
+          "output": 135,
+          "interpolation": "LINEAR"
+        }
+      ],
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 1,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 1,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 2,
+          "target": {
+            "node": 1,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 3,
+          "target": {
+            "node": 2,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 4,
+          "target": {
+            "node": 2,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 5,
+          "target": {
+            "node": 2,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 6,
+          "target": {
+            "node": 3,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 7,
+          "target": {
+            "node": 3,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 8,
+          "target": {
+            "node": 3,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 9,
+          "target": {
+            "node": 4,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 10,
+          "target": {
+            "node": 4,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 11,
+          "target": {
+            "node": 4,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 12,
+          "target": {
+            "node": 5,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 13,
+          "target": {
+            "node": 5,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 14,
+          "target": {
+            "node": 5,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 15,
+          "target": {
+            "node": 6,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 16,
+          "target": {
+            "node": 6,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 17,
+          "target": {
+            "node": 6,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 18,
+          "target": {
+            "node": 8,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 19,
+          "target": {
+            "node": 8,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 20,
+          "target": {
+            "node": 8,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 21,
+          "target": {
+            "node": 9,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 22,
+          "target": {
+            "node": 9,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 23,
+          "target": {
+            "node": 9,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 24,
+          "target": {
+            "node": 10,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 25,
+          "target": {
+            "node": 10,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 26,
+          "target": {
+            "node": 10,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 27,
+          "target": {
+            "node": 11,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 28,
+          "target": {
+            "node": 11,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 29,
+          "target": {
+            "node": 11,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 30,
+          "target": {
+            "node": 32,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 31,
+          "target": {
+            "node": 32,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 32,
+          "target": {
+            "node": 32,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 33,
+          "target": {
+            "node": 33,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 34,
+          "target": {
+            "node": 33,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 35,
+          "target": {
+            "node": 33,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 36,
+          "target": {
+            "node": 34,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 37,
+          "target": {
+            "node": 34,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 38,
+          "target": {
+            "node": 34,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 39,
+          "target": {
+            "node": 35,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 40,
+          "target": {
+            "node": 35,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 41,
+          "target": {
+            "node": 35,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 42,
+          "target": {
+            "node": 40,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 43,
+          "target": {
+            "node": 40,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 44,
+          "target": {
+            "node": 40,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 45,
+          "target": {
+            "node": 41,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 46,
+          "target": {
+            "node": 41,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 47,
+          "target": {
+            "node": 41,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 48,
+          "target": {
+            "node": 42,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 49,
+          "target": {
+            "node": 42,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 50,
+          "target": {
+            "node": 42,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 51,
+          "target": {
+            "node": 44,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 52,
+          "target": {
+            "node": 44,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 53,
+          "target": {
+            "node": 44,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 54,
+          "target": {
+            "node": 45,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 55,
+          "target": {
+            "node": 45,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 56,
+          "target": {
+            "node": 45,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 57,
+          "target": {
+            "node": 46,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 58,
+          "target": {
+            "node": 46,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 59,
+          "target": {
+            "node": 46,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 60,
+          "target": {
+            "node": 48,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 61,
+          "target": {
+            "node": 48,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 62,
+          "target": {
+            "node": 48,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 63,
+          "target": {
+            "node": 49,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 64,
+          "target": {
+            "node": 49,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 65,
+          "target": {
+            "node": 49,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 66,
+          "target": {
+            "node": 50,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 67,
+          "target": {
+            "node": 50,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 68,
+          "target": {
+            "node": 50,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 69,
+          "target": {
+            "node": 52,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 70,
+          "target": {
+            "node": 52,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 71,
+          "target": {
+            "node": 52,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 72,
+          "target": {
+            "node": 53,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 73,
+          "target": {
+            "node": 53,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 74,
+          "target": {
+            "node": 53,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 75,
+          "target": {
+            "node": 54,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 76,
+          "target": {
+            "node": 54,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 77,
+          "target": {
+            "node": 54,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 78,
+          "target": {
+            "node": 56,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 79,
+          "target": {
+            "node": 56,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 80,
+          "target": {
+            "node": 56,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 81,
+          "target": {
+            "node": 57,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 82,
+          "target": {
+            "node": 57,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 83,
+          "target": {
+            "node": 57,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 84,
+          "target": {
+            "node": 58,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 85,
+          "target": {
+            "node": 58,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 86,
+          "target": {
+            "node": 58,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 87,
+          "target": {
+            "node": 59,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 88,
+          "target": {
+            "node": 59,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 89,
+          "target": {
+            "node": 59,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 90,
+          "target": {
+            "node": 61,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 91,
+          "target": {
+            "node": 61,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 92,
+          "target": {
+            "node": 61,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 93,
+          "target": {
+            "node": 62,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 94,
+          "target": {
+            "node": 62,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 95,
+          "target": {
+            "node": 62,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 96,
+          "target": {
+            "node": 63,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 97,
+          "target": {
+            "node": 63,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 98,
+          "target": {
+            "node": 63,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 99,
+          "target": {
+            "node": 64,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 100,
+          "target": {
+            "node": 64,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 101,
+          "target": {
+            "node": 64,
+            "path": "scale"
+          }
+        }
+      ]
+    }
+  ]
+}

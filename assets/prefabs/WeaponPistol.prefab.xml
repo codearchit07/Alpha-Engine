@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlphaPrefab xmlns:alpha="https://alpha-engine.dev/xml">
+    <!-- Placeholder Pistol (a primitive; swap the Cube3D for a Mesh3D + <ArrayMesh> once the model exists). Referenced by assets/Weapons/Pistol.toml. -->
+    <Cube3D alpha:id="@+id/weapon" alpha:name="WeaponPistol" alpha:color="0.25,0.25,0.28" alpha:transform="Transform3D(0,0,0,0,0,0,0.05,0.12,0.22)">
+        <!-- The muzzle: an empty node at the tip of the barrel; a shot's beam (Bullet.gs) starts here. z = the barrel's tip, in metres from the weapon's centre. -->
+        <NodeObject alpha:name="Muzzle" alpha:transform="Transform3D(0,0,-0.11,0,0,0,1,1,1)"/>
+    </Cube3D>
+</AlphaPrefab>

@@ -1,0 +1,1069 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlphaScene
+    alpha:type="Scene"
+    xmlns:alpha="http://schemas.alphaengine.dev/scene">
+    <Resources>
+        <Texture2D
+            alpha:id="@+id/sky_tex"
+            alpha:src="res://Images/skyBox.jpeg"/>
+        <ArrayMesh
+            alpha:id="@+id/tree_mesh"
+            alpha:src="res://Models/Tree_LOD85.glb"/>
+        <!-- LEVEL:RES:BEGIN (tools/gen_level.py) -->
+        <ArrayMesh alpha:id="@+id/m_Bush_Common" alpha:src="res://Level/Bush_Common.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Bush_Common_Flowers" alpha:src="res://Level/Bush_Common_Flowers.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Clover_1" alpha:src="res://Level/Clover_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Clover_2" alpha:src="res://Level/Clover_2.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_CommonTree_1" alpha:src="res://Level/CommonTree_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_CommonTree_2" alpha:src="res://Level/CommonTree_2.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_CommonTree_3" alpha:src="res://Level/CommonTree_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_CommonTree_4" alpha:src="res://Level/CommonTree_4.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_CommonTree_5" alpha:src="res://Level/CommonTree_5.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_DeadTree_1" alpha:src="res://Level/DeadTree_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_DeadTree_3" alpha:src="res://Level/DeadTree_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_DeadTree_4" alpha:src="res://Level/DeadTree_4.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Fern_1" alpha:src="res://Level/Fern_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Flower_3_Single" alpha:src="res://Level/Flower_3_Single.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Flower_4_Group" alpha:src="res://Level/Flower_4_Group.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Grass_Common_Short" alpha:src="res://Level/Grass_Common_Short.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Grass_Common_Tall" alpha:src="res://Level/Grass_Common_Tall.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Grass_Wispy_Short" alpha:src="res://Level/Grass_Wispy_Short.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Grass_Wispy_Tall" alpha:src="res://Level/Grass_Wispy_Tall.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Mushroom_Common" alpha:src="res://Level/Mushroom_Common.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Mushroom_Laetiporus" alpha:src="res://Level/Mushroom_Laetiporus.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pebble_Round_1" alpha:src="res://Level/Pebble_Round_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pebble_Round_2" alpha:src="res://Level/Pebble_Round_2.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pebble_Round_3" alpha:src="res://Level/Pebble_Round_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pebble_Round_5" alpha:src="res://Level/Pebble_Round_5.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pebble_Square_3" alpha:src="res://Level/Pebble_Square_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pebble_Square_4" alpha:src="res://Level/Pebble_Square_4.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pebble_Square_6" alpha:src="res://Level/Pebble_Square_6.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pine_1" alpha:src="res://Level/Pine_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pine_2" alpha:src="res://Level/Pine_2.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pine_3" alpha:src="res://Level/Pine_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pine_4" alpha:src="res://Level/Pine_4.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Pine_5" alpha:src="res://Level/Pine_5.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Plant_1" alpha:src="res://Level/Plant_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Plant_1_Big" alpha:src="res://Level/Plant_1_Big.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Plant_7" alpha:src="res://Level/Plant_7.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Plant_7_Big" alpha:src="res://Level/Plant_7_Big.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Round_Small_1" alpha:src="res://Level/RockPath_Round_Small_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Round_Small_2" alpha:src="res://Level/RockPath_Round_Small_2.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Round_Small_3" alpha:src="res://Level/RockPath_Round_Small_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Round_Thin" alpha:src="res://Level/RockPath_Round_Thin.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Round_Wide" alpha:src="res://Level/RockPath_Round_Wide.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Square_Small_1" alpha:src="res://Level/RockPath_Square_Small_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Square_Small_2" alpha:src="res://Level/RockPath_Square_Small_2.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Square_Small_3" alpha:src="res://Level/RockPath_Square_Small_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Square_Thin" alpha:src="res://Level/RockPath_Square_Thin.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_RockPath_Square_Wide" alpha:src="res://Level/RockPath_Square_Wide.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Rock_Medium_1" alpha:src="res://Level/Rock_Medium_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Rock_Medium_2" alpha:src="res://Level/Rock_Medium_2.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_Rock_Medium_3" alpha:src="res://Level/Rock_Medium_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_TwistedTree_1" alpha:src="res://Level/TwistedTree_1.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_TwistedTree_2" alpha:src="res://Level/TwistedTree_2.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_TwistedTree_3" alpha:src="res://Level/TwistedTree_3.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_TwistedTree_4" alpha:src="res://Level/TwistedTree_4.gltf"/>
+        <ArrayMesh alpha:id="@+id/m_TwistedTree_5" alpha:src="res://Level/TwistedTree_5.gltf"/>
+        <!-- LEVEL:RES:END -->
+
+        <CanvasXml
+            alpha:id="@+id/hud_ui"
+            alpha:src="res://ui/match.xml"/>
+        <CanvasXml
+            alpha:id="@+id/settings_ui"
+            alpha:src="res://ui/settings.xml"/>
+    </Resources>
+
+    <Scene alpha:name="World">
+        <!-- <Environment>: the scene's look (sun, ambient, fog, sky, grading, post effects) from assets/Environment.toml; every key in it
+             overrides world.lgt + engine_config.toml [Graphics]. The sky picture itself is the <SkyBox> below. -->
+        <Environment
+            alpha:config="Environment"/>
+
+        <SkyBox
+            alpha:texture="@id/sky_tex"/>
+
+        <Light3D
+            alpha:id="@+id/scene_lights"
+            alpha:name="SceneLights"
+            alpha:source="res://world.lgt"/>
+
+        <!-- The player, the enemies and the weapons are PREFABS (prefabs/*.prefab.xml): Match.gs instantiates them from the
+             Participants / Characters DataObjects when this scene wakes up (the MatchSpawner NodeObject below). -->
+
+        <!-- The scene's spawner: a NodeObject whose script spawns the match (the player, the enemies, their weapons). Without it nothing
+             would be placed in this scene. -->
+        <NodeObject
+            alpha:id="@+id/match_spawner"
+            alpha:name="MatchSpawner">
+            <Script alpha:src="res://scripts/MatchSpawner.gsrc"/>
+        </NodeObject>
+
+        <Quad3D
+            alpha:id="@+id/ground"
+            alpha:enable="true"
+            alpha:name="Ground"
+            alpha:size="320,320"
+            alpha:color="0.30,0.40,0.22"
+            alpha:visible="true"
+            alpha:transform="Transform3D(0,0,0,0,0,0,1,1,1)">
+            <QuadCollider3D/>
+        </Quad3D>
+
+
+        <StaticBody3D
+            alpha:id="@+id/tree"
+            alpha:name="Tree"
+            alpha:visible="true"
+            alpha:transform="Transform3D(20,0,-50,0,0,0,1,1,1)">
+            <MeshInstance alpha:mesh="@id/tree_mesh"/>
+            <CapsuleCollider3D
+                alpha:radius="0.4"
+                alpha:height="4"/> <!-- Remove the 'centre' attribute -->
+        </StaticBody3D>
+        <!-- LEVEL:NODES:BEGIN (tools/gen_level.py) -->
+        <StaticBody3D alpha:id="@+id/lv1" alpha:name="Pine_5_1" alpha:visible="true"
+            alpha:transform="Transform3D(-29.46,0.00,-10.90,0,210,0,0.98,0.98,0.98)">
+            <MeshInstance alpha:mesh="@id/m_Pine_5"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv2" alpha:name="Pine_5_2" alpha:visible="true"
+            alpha:transform="Transform3D(-29.97,0.00,-3.18,0,298,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_Pine_5"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv3" alpha:name="CommonTree_4_3" alpha:visible="true"
+            alpha:transform="Transform3D(-53.22,0.00,-23.69,0,80,0,0.96,0.96,0.96)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_4"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv4" alpha:name="CommonTree_5_4" alpha:visible="true"
+            alpha:transform="Transform3D(-42.51,0.00,-9.68,0,111,0,0.99,0.99,0.99)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_5"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv5" alpha:name="CommonTree_2_5" alpha:visible="true"
+            alpha:transform="Transform3D(-35.71,0.00,-13.20,0,197,0,1.06,1.06,1.06)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_2"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv6" alpha:name="Pine_5_6" alpha:visible="true"
+            alpha:transform="Transform3D(-35.09,0.00,-6.79,0,113,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_Pine_5"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv7" alpha:name="Pine_2_7" alpha:visible="true"
+            alpha:transform="Transform3D(-46.49,0.00,-13.06,0,88,0,1.16,1.16,1.16)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv8" alpha:name="TwistedTree_3_8" alpha:visible="true"
+            alpha:transform="Transform3D(17.87,0.00,3.11,0,26,0,1.13,1.13,1.13)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv9" alpha:name="CommonTree_4_9" alpha:visible="true"
+            alpha:transform="Transform3D(30.61,0.00,5.60,0,346,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_4"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv10" alpha:name="TwistedTree_3_10" alpha:visible="true"
+            alpha:transform="Transform3D(46.16,0.00,11.39,0,126,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv11" alpha:name="Pine_1_11" alpha:visible="true"
+            alpha:transform="Transform3D(39.62,0.00,7.67,0,253,0,0.97,0.97,0.97)">
+            <MeshInstance alpha:mesh="@id/m_Pine_1"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv12" alpha:name="TwistedTree_3_12" alpha:visible="true"
+            alpha:transform="Transform3D(18.90,0.00,-16.66,0,319,0,1.16,1.16,1.16)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv13" alpha:name="CommonTree_5_13" alpha:visible="true"
+            alpha:transform="Transform3D(23.76,0.00,23.54,0,21,0,0.99,0.99,0.99)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_5"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv14" alpha:name="Pine_4_14" alpha:visible="true"
+            alpha:transform="Transform3D(36.54,0.00,1.29,0,179,0,1.23,1.23,1.23)">
+            <MeshInstance alpha:mesh="@id/m_Pine_4"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv15" alpha:name="TwistedTree_4_15" alpha:visible="true"
+            alpha:transform="Transform3D(-40.79,0.00,37.57,0,100,0,1.21,1.21,1.21)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_4"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv16" alpha:name="Pine_2_16" alpha:visible="true"
+            alpha:transform="Transform3D(-26.73,0.00,38.55,0,299,0,0.95,0.95,0.95)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv17" alpha:name="CommonTree_3_17" alpha:visible="true"
+            alpha:transform="Transform3D(-23.22,0.00,42.82,0,249,0,1.24,1.24,1.24)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv18" alpha:name="TwistedTree_5_18" alpha:visible="true"
+            alpha:transform="Transform3D(-31.34,0.00,31.32,0,144,0,1.07,1.07,1.07)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_5"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv19" alpha:name="CommonTree_2_19" alpha:visible="true"
+            alpha:transform="Transform3D(-11.90,0.00,36.92,0,344,0,1.14,1.14,1.14)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_2"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv20" alpha:name="Pine_4_20" alpha:visible="true"
+            alpha:transform="Transform3D(-38.17,0.00,27.88,0,168,0,1.25,1.25,1.25)">
+            <MeshInstance alpha:mesh="@id/m_Pine_4"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv21" alpha:name="TwistedTree_3_21" alpha:visible="true"
+            alpha:transform="Transform3D(28.10,0.00,-29.35,0,249,0,1.09,1.09,1.09)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv22" alpha:name="DeadTree_3_22" alpha:visible="true"
+            alpha:transform="Transform3D(23.93,0.00,-34.62,0,196,0,0.99,0.99,0.99)">
+            <MeshInstance alpha:mesh="@id/m_DeadTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.45" alpha:height="6.00" alpha:center="0,3.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv23" alpha:name="DeadTree_1_23" alpha:visible="true"
+            alpha:transform="Transform3D(40.87,0.00,-32.13,0,94,0,1.16,1.16,1.16)">
+            <MeshInstance alpha:mesh="@id/m_DeadTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.45" alpha:height="6.00" alpha:center="0,3.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv24" alpha:name="TwistedTree_3_24" alpha:visible="true"
+            alpha:transform="Transform3D(31.53,0.00,-44.99,0,221,0,1.14,1.14,1.14)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv25" alpha:name="Pine_4_25" alpha:visible="true"
+            alpha:transform="Transform3D(16.83,0.00,-24.52,0,10,0,1.06,1.06,1.06)">
+            <MeshInstance alpha:mesh="@id/m_Pine_4"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv26" alpha:name="DeadTree_4_26" alpha:visible="true"
+            alpha:transform="Transform3D(29.20,0.00,-20.20,0,260,0,1.19,1.19,1.19)">
+            <MeshInstance alpha:mesh="@id/m_DeadTree_4"/>
+            <CapsuleCollider3D alpha:radius="0.45" alpha:height="6.00" alpha:center="0,3.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv27" alpha:name="CommonTree_3_27" alpha:visible="true"
+            alpha:transform="Transform3D(33.65,0.00,-31.97,0,225,0,1.01,1.01,1.01)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv28" alpha:name="CommonTree_3_28" alpha:visible="true"
+            alpha:transform="Transform3D(43.97,0.00,-44.11,0,31,0,1.19,1.19,1.19)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv29" alpha:name="TwistedTree_4_29" alpha:visible="true"
+            alpha:transform="Transform3D(-38.74,0.00,-48.44,0,156,0,1.22,1.22,1.22)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_4"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv30" alpha:name="DeadTree_4_30" alpha:visible="true"
+            alpha:transform="Transform3D(-54.52,0.00,-42.89,0,268,0,1.09,1.09,1.09)">
+            <MeshInstance alpha:mesh="@id/m_DeadTree_4"/>
+            <CapsuleCollider3D alpha:radius="0.45" alpha:height="6.00" alpha:center="0,3.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv31" alpha:name="DeadTree_1_31" alpha:visible="true"
+            alpha:transform="Transform3D(-47.44,0.00,-37.31,0,326,0,1.00,1.00,1.00)">
+            <MeshInstance alpha:mesh="@id/m_DeadTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.45" alpha:height="6.00" alpha:center="0,3.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv32" alpha:name="CommonTree_3_32" alpha:visible="true"
+            alpha:transform="Transform3D(-40.34,0.00,-62.36,0,197,0,1.00,1.00,1.00)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv33" alpha:name="TwistedTree_1_33" alpha:visible="true"
+            alpha:transform="Transform3D(-36.01,0.00,-37.84,0,336,0,1.11,1.11,1.11)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv34" alpha:name="TwistedTree_1_34" alpha:visible="true"
+            alpha:transform="Transform3D(57.90,0.00,43.50,0,105,0,1.03,1.03,1.03)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv35" alpha:name="Pine_4_35" alpha:visible="true"
+            alpha:transform="Transform3D(52.71,0.00,55.94,0,22,0,1.20,1.20,1.20)">
+            <MeshInstance alpha:mesh="@id/m_Pine_4"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv36" alpha:name="CommonTree_5_36" alpha:visible="true"
+            alpha:transform="Transform3D(50.78,0.00,24.82,0,330,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_5"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv37" alpha:name="CommonTree_1_37" alpha:visible="true"
+            alpha:transform="Transform3D(40.91,0.00,43.89,0,280,0,1.21,1.21,1.21)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv38" alpha:name="Pine_2_38" alpha:visible="true"
+            alpha:transform="Transform3D(39.91,0.00,34.19,0,261,0,1.09,1.09,1.09)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv39" alpha:name="CommonTree_2_39" alpha:visible="true"
+            alpha:transform="Transform3D(52.91,0.00,39.84,0,15,0,1.01,1.01,1.01)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_2"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv40" alpha:name="Pine_1_40" alpha:visible="true"
+            alpha:transform="Transform3D(60.07,0.00,49.69,0,221,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_Pine_1"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv41" alpha:name="CommonTree_4_41" alpha:visible="true"
+            alpha:transform="Transform3D(48.52,0.00,34.76,0,89,0,1.10,1.10,1.10)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_4"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv42" alpha:name="Pine_4_42" alpha:visible="true"
+            alpha:transform="Transform3D(16.82,0.00,-70.87,0,44,0,0.99,0.99,0.99)">
+            <MeshInstance alpha:mesh="@id/m_Pine_4"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv43" alpha:name="Pine_1_43" alpha:visible="true"
+            alpha:transform="Transform3D(-3.26,0.00,-60.76,0,109,0,1.01,1.01,1.01)">
+            <MeshInstance alpha:mesh="@id/m_Pine_1"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv44" alpha:name="DeadTree_3_44" alpha:visible="true"
+            alpha:transform="Transform3D(11.21,0.00,-51.16,0,318,0,0.99,0.99,0.99)">
+            <MeshInstance alpha:mesh="@id/m_DeadTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.45" alpha:height="6.00" alpha:center="0,3.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv45" alpha:name="DeadTree_4_45" alpha:visible="true"
+            alpha:transform="Transform3D(6.21,0.00,-63.28,0,59,0,1.22,1.22,1.22)">
+            <MeshInstance alpha:mesh="@id/m_DeadTree_4"/>
+            <CapsuleCollider3D alpha:radius="0.45" alpha:height="6.00" alpha:center="0,3.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv46" alpha:name="TwistedTree_5_46" alpha:visible="true"
+            alpha:transform="Transform3D(-3.16,0.00,-67.57,0,152,0,1.07,1.07,1.07)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_5"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv47" alpha:name="CommonTree_1_47" alpha:visible="true"
+            alpha:transform="Transform3D(-5.44,0.00,-55.90,0,186,0,1.07,1.07,1.07)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv48" alpha:name="Pine_2_48" alpha:visible="true"
+            alpha:transform="Transform3D(-6.45,0.00,-40.02,0,38,0,1.24,1.24,1.24)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv49" alpha:name="Pine_2_49" alpha:visible="true"
+            alpha:transform="Transform3D(-2.69,0.00,81.38,0,306,0,1.20,1.20,1.20)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv50" alpha:name="CommonTree_5_50" alpha:visible="true"
+            alpha:transform="Transform3D(-9.75,0.00,42.57,0,205,0,1.23,1.23,1.23)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_5"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv51" alpha:name="Pine_2_51" alpha:visible="true"
+            alpha:transform="Transform3D(-1.19,0.00,58.29,0,26,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv52" alpha:name="TwistedTree_1_52" alpha:visible="true"
+            alpha:transform="Transform3D(11.82,0.00,57.18,0,80,0,1.13,1.13,1.13)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv53" alpha:name="Pine_5_53" alpha:visible="true"
+            alpha:transform="Transform3D(-0.42,0.00,66.57,0,330,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_Pine_5"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv54" alpha:name="Pine_3_54" alpha:visible="true"
+            alpha:transform="Transform3D(6.88,0.00,60.65,0,191,0,1.14,1.14,1.14)">
+            <MeshInstance alpha:mesh="@id/m_Pine_3"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv55" alpha:name="TwistedTree_3_55" alpha:visible="true"
+            alpha:transform="Transform3D(2.68,0.00,71.40,0,7,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv56" alpha:name="TwistedTree_2_56" alpha:visible="true"
+            alpha:transform="Transform3D(-51.59,0.00,-112.78,0,125,0,1.14,1.14,1.14)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_2"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv57" alpha:name="Pine_2_57" alpha:visible="true"
+            alpha:transform="Transform3D(84.06,0.00,30.43,0,239,0,1.02,1.02,1.02)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv58" alpha:name="TwistedTree_1_58" alpha:visible="true"
+            alpha:transform="Transform3D(-71.70,0.00,69.56,0,57,0,1.16,1.16,1.16)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv59" alpha:name="CommonTree_2_59" alpha:visible="true"
+            alpha:transform="Transform3D(-78.11,0.00,28.52,0,318,0,1.01,1.01,1.01)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_2"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv60" alpha:name="Pine_2_60" alpha:visible="true"
+            alpha:transform="Transform3D(16.83,0.00,86.46,0,279,0,1.09,1.09,1.09)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv61" alpha:name="CommonTree_3_61" alpha:visible="true"
+            alpha:transform="Transform3D(102.48,0.00,67.35,0,84,0,1.11,1.11,1.11)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_3"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv62" alpha:name="TwistedTree_5_62" alpha:visible="true"
+            alpha:transform="Transform3D(-89.70,0.00,-57.90,0,117,0,1.14,1.14,1.14)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_5"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv63" alpha:name="Pine_5_63" alpha:visible="true"
+            alpha:transform="Transform3D(84.38,0.00,-12.44,0,264,0,1.22,1.22,1.22)">
+            <MeshInstance alpha:mesh="@id/m_Pine_5"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv64" alpha:name="TwistedTree_1_64" alpha:visible="true"
+            alpha:transform="Transform3D(28.86,0.00,-79.08,0,210,0,1.29,1.29,1.29)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv65" alpha:name="Pine_2_65" alpha:visible="true"
+            alpha:transform="Transform3D(86.91,0.00,-71.97,0,345,0,1.22,1.22,1.22)">
+            <MeshInstance alpha:mesh="@id/m_Pine_2"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv66" alpha:name="TwistedTree_1_66" alpha:visible="true"
+            alpha:transform="Transform3D(-65.53,0.00,73.36,0,24,0,1.23,1.23,1.23)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_1"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv67" alpha:name="TwistedTree_2_67" alpha:visible="true"
+            alpha:transform="Transform3D(-5.41,0.00,-89.23,0,234,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_TwistedTree_2"/>
+            <CapsuleCollider3D alpha:radius="0.65" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv68" alpha:name="Pine_1_68" alpha:visible="true"
+            alpha:transform="Transform3D(-110.72,0.00,32.72,0,231,0,1.22,1.22,1.22)">
+            <MeshInstance alpha:mesh="@id/m_Pine_1"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv69" alpha:name="Pine_5_69" alpha:visible="true"
+            alpha:transform="Transform3D(75.33,0.00,44.88,0,174,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_Pine_5"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv70" alpha:name="CommonTree_5_70" alpha:visible="true"
+            alpha:transform="Transform3D(-124.42,0.00,12.51,0,168,0,1.10,1.10,1.10)">
+            <MeshInstance alpha:mesh="@id/m_CommonTree_5"/>
+            <CapsuleCollider3D alpha:radius="0.75" alpha:height="7.00" alpha:center="0,3.50,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv71" alpha:name="Pine_4_71" alpha:visible="true"
+            alpha:transform="Transform3D(11.28,0.00,-127.71,0,165,0,1.01,1.01,1.01)">
+            <MeshInstance alpha:mesh="@id/m_Pine_4"/>
+            <CapsuleCollider3D alpha:radius="0.50" alpha:height="8.00" alpha:center="0,4.00,0"/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv72" alpha:name="Rock_Medium_2_72" alpha:visible="true"
+            alpha:transform="Transform3D(-14.33,0.00,-12.56,0,139,0,1.60,1.60,1.60)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv73" alpha:name="Rock_Medium_3_73" alpha:visible="true"
+            alpha:transform="Transform3D(17.58,0.00,-11.71,0,343,0,1.31,1.31,1.31)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv74" alpha:name="Rock_Medium_3_74" alpha:visible="true"
+            alpha:transform="Transform3D(-12.13,0.00,13.06,0,41,0,1.17,1.17,1.17)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv75" alpha:name="Rock_Medium_2_75" alpha:visible="true"
+            alpha:transform="Transform3D(13.83,0.00,14.32,0,57,0,1.24,1.24,1.24)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv76" alpha:name="Rock_Medium_2_76" alpha:visible="true"
+            alpha:transform="Transform3D(-23.84,0.00,-26.70,0,51,0,1.18,1.18,1.18)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv77" alpha:name="Rock_Medium_2_77" alpha:visible="true"
+            alpha:transform="Transform3D(27.05,0.00,-24.07,0,43,0,1.50,1.50,1.50)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv78" alpha:name="Rock_Medium_3_78" alpha:visible="true"
+            alpha:transform="Transform3D(-21.88,0.00,24.94,0,134,0,1.17,1.17,1.17)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv79" alpha:name="Rock_Medium_3_79" alpha:visible="true"
+            alpha:transform="Transform3D(20.70,0.00,30.43,0,333,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv80" alpha:name="Rock_Medium_2_80" alpha:visible="true"
+            alpha:transform="Transform3D(0.10,0.00,-42.94,0,300,0,1.06,1.06,1.06)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv81" alpha:name="Rock_Medium_1_81" alpha:visible="true"
+            alpha:transform="Transform3D(-0.78,0.00,43.43,0,157,0,1.58,1.58,1.58)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_1"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv82" alpha:name="Rock_Medium_2_82" alpha:visible="true"
+            alpha:transform="Transform3D(-9.04,0.00,2.87,0,292,0,1.53,1.53,1.53)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv83" alpha:name="Rock_Medium_3_83" alpha:visible="true"
+            alpha:transform="Transform3D(10.76,0.00,-1.69,0,336,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv84" alpha:name="Rock_Medium_2_84" alpha:visible="true"
+            alpha:transform="Transform3D(-37.18,0.00,-2.62,0,334,0,0.82,0.82,0.82)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv85" alpha:name="Rock_Medium_2_85" alpha:visible="true"
+            alpha:transform="Transform3D(28.17,0.00,-0.01,0,86,0,1.00,1.00,1.00)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv86" alpha:name="Rock_Medium_2_86" alpha:visible="true"
+            alpha:transform="Transform3D(-32.06,0.00,37.90,0,197,0,1.01,1.01,1.01)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv87" alpha:name="Rock_Medium_2_87" alpha:visible="true"
+            alpha:transform="Transform3D(23.23,0.00,-41.11,0,205,0,0.93,0.93,0.93)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv88" alpha:name="Rock_Medium_1_88" alpha:visible="true"
+            alpha:transform="Transform3D(-45.16,0.00,-29.84,0,191,0,1.14,1.14,1.14)">
+            <MeshInstance alpha:mesh="@id/m_Rock_Medium_1"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv89" alpha:name="RockPath_Round_Small_2_89" alpha:visible="true"
+            alpha:transform="Transform3D(18.53,0.02,-40.00,0,138,0,1.17,1.17,1.17)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv90" alpha:name="RockPath_Square_Wide_90" alpha:visible="true"
+            alpha:transform="Transform3D(18.73,0.02,-37.28,0,314,0,1.15,1.15,1.15)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Wide"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv91" alpha:name="RockPath_Round_Thin_91" alpha:visible="true"
+            alpha:transform="Transform3D(17.68,0.02,-35.07,0,290,0,1.13,1.13,1.13)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Thin"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv92" alpha:name="RockPath_Square_Small_1_92" alpha:visible="true"
+            alpha:transform="Transform3D(16.25,0.02,-32.09,0,334,0,1.02,1.02,1.02)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_1"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv93" alpha:name="RockPath_Square_Small_1_93" alpha:visible="true"
+            alpha:transform="Transform3D(15.80,0.02,-29.23,0,39,0,0.97,0.97,0.97)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_1"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv94" alpha:name="RockPath_Square_Small_2_94" alpha:visible="true"
+            alpha:transform="Transform3D(14.77,0.02,-26.91,0,297,0,0.93,0.93,0.93)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv95" alpha:name="RockPath_Square_Small_1_95" alpha:visible="true"
+            alpha:transform="Transform3D(12.90,0.02,-24.15,0,0,0,1.13,1.13,1.13)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_1"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv96" alpha:name="RockPath_Square_Small_3_96" alpha:visible="true"
+            alpha:transform="Transform3D(12.72,0.02,-21.85,0,109,0,1.09,1.09,1.09)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv97" alpha:name="RockPath_Round_Small_3_97" alpha:visible="true"
+            alpha:transform="Transform3D(11.72,0.02,-19.54,0,275,0,1.03,1.03,1.03)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv98" alpha:name="RockPath_Round_Small_3_98" alpha:visible="true"
+            alpha:transform="Transform3D(11.26,0.02,-17.26,0,140,0,1.07,1.07,1.07)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv99" alpha:name="RockPath_Square_Small_3_99" alpha:visible="true"
+            alpha:transform="Transform3D(10.61,0.02,-14.89,0,359,0,1.06,1.06,1.06)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv100" alpha:name="RockPath_Square_Thin_100" alpha:visible="true"
+            alpha:transform="Transform3D(11.18,0.02,-12.46,0,171,0,1.17,1.17,1.17)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Thin"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv101" alpha:name="RockPath_Round_Small_2_101" alpha:visible="true"
+            alpha:transform="Transform3D(11.02,0.02,-10.07,0,234,0,1.02,1.02,1.02)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv102" alpha:name="RockPath_Round_Small_2_102" alpha:visible="true"
+            alpha:transform="Transform3D(11.94,0.02,-7.83,0,151,0,1.10,1.10,1.10)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv103" alpha:name="RockPath_Square_Wide_103" alpha:visible="true"
+            alpha:transform="Transform3D(13.07,0.02,-5.42,0,12,0,0.97,0.97,0.97)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Wide"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv104" alpha:name="RockPath_Square_Wide_104" alpha:visible="true"
+            alpha:transform="Transform3D(13.60,0.02,-2.95,0,2,0,1.02,1.02,1.02)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Wide"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv105" alpha:name="RockPath_Square_Small_2_105" alpha:visible="true"
+            alpha:transform="Transform3D(14.42,0.02,-0.52,0,72,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv106" alpha:name="RockPath_Round_Small_2_106" alpha:visible="true"
+            alpha:transform="Transform3D(15.79,0.02,2.29,0,274,0,0.97,0.97,0.97)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv107" alpha:name="RockPath_Square_Small_3_107" alpha:visible="true"
+            alpha:transform="Transform3D(17.00,0.02,4.73,0,80,0,0.96,0.96,0.96)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv108" alpha:name="RockPath_Round_Thin_108" alpha:visible="true"
+            alpha:transform="Transform3D(18.25,0.02,7.26,0,142,0,0.94,0.94,0.94)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Thin"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv109" alpha:name="RockPath_Square_Small_3_109" alpha:visible="true"
+            alpha:transform="Transform3D(18.22,0.02,9.63,0,22,0,0.92,0.92,0.92)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv110" alpha:name="RockPath_Square_Thin_110" alpha:visible="true"
+            alpha:transform="Transform3D(19.09,0.02,12.15,0,335,0,1.20,1.20,1.20)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Thin"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv111" alpha:name="RockPath_Round_Small_1_111" alpha:visible="true"
+            alpha:transform="Transform3D(19.12,0.02,14.61,0,168,0,1.06,1.06,1.06)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_1"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv112" alpha:name="RockPath_Square_Wide_112" alpha:visible="true"
+            alpha:transform="Transform3D(19.06,0.02,17.06,0,159,0,1.20,1.20,1.20)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Wide"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv113" alpha:name="RockPath_Round_Wide_113" alpha:visible="true"
+            alpha:transform="Transform3D(18.17,0.02,19.35,0,344,0,1.01,1.01,1.01)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Wide"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv114" alpha:name="RockPath_Round_Small_2_114" alpha:visible="true"
+            alpha:transform="Transform3D(17.59,0.02,21.65,0,111,0,1.13,1.13,1.13)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv115" alpha:name="RockPath_Round_Wide_115" alpha:visible="true"
+            alpha:transform="Transform3D(16.27,0.02,24.49,0,134,0,1.04,1.04,1.04)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Wide"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv116" alpha:name="RockPath_Round_Small_2_116" alpha:visible="true"
+            alpha:transform="Transform3D(15.24,0.02,27.42,0,171,0,1.12,1.12,1.12)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv117" alpha:name="RockPath_Round_Small_2_117" alpha:visible="true"
+            alpha:transform="Transform3D(14.43,0.02,30.13,0,15,0,1.13,1.13,1.13)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_2"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv118" alpha:name="RockPath_Round_Wide_118" alpha:visible="true"
+            alpha:transform="Transform3D(13.49,0.02,32.36,0,70,0,0.92,0.92,0.92)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Wide"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv119" alpha:name="RockPath_Square_Small_3_119" alpha:visible="true"
+            alpha:transform="Transform3D(12.28,0.02,34.61,0,345,0,0.98,0.98,0.98)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv120" alpha:name="RockPath_Round_Small_3_120" alpha:visible="true"
+            alpha:transform="Transform3D(11.82,0.02,37.30,0,333,0,1.11,1.11,1.11)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Round_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <StaticBody3D alpha:id="@+id/lv121" alpha:name="RockPath_Square_Small_3_121" alpha:visible="true"
+            alpha:transform="Transform3D(11.51,0.02,39.74,0,340,0,1.09,1.09,1.09)">
+            <MeshInstance alpha:mesh="@id/m_RockPath_Square_Small_3"/>
+            <MeshCollider3D/>
+        </StaticBody3D>
+        <Mesh3D alpha:id="@+id/lv122" alpha:name="Bush_Common_Flowers_122" alpha:visible="true"
+            alpha:transform="Transform3D(12.39,0.00,71.90,0,139,0,1.38,1.38,1.38)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common_Flowers"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv123" alpha:name="Bush_Common_123" alpha:visible="true"
+            alpha:transform="Transform3D(-8.13,0.00,-0.32,0,266,0,1.30,1.30,1.30)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv124" alpha:name="Bush_Common_Flowers_124" alpha:visible="true"
+            alpha:transform="Transform3D(-58.96,0.00,-45.56,0,282,0,1.13,1.13,1.13)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common_Flowers"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv125" alpha:name="Bush_Common_125" alpha:visible="true"
+            alpha:transform="Transform3D(9.14,0.00,-8.54,0,173,0,1.22,1.22,1.22)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv126" alpha:name="Bush_Common_126" alpha:visible="true"
+            alpha:transform="Transform3D(-12.84,0.00,64.90,0,95,0,1.39,1.39,1.39)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv127" alpha:name="Bush_Common_Flowers_127" alpha:visible="true"
+            alpha:transform="Transform3D(-27.29,0.00,44.10,0,48,0,0.99,0.99,0.99)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common_Flowers"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv128" alpha:name="Bush_Common_128" alpha:visible="true"
+            alpha:transform="Transform3D(-34.90,0.00,15.73,0,106,0,1.29,1.29,1.29)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv129" alpha:name="Bush_Common_Flowers_129" alpha:visible="true"
+            alpha:transform="Transform3D(-24.82,0.00,-12.94,0,89,0,1.00,1.00,1.00)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common_Flowers"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv130" alpha:name="Bush_Common_130" alpha:visible="true"
+            alpha:transform="Transform3D(6.99,0.00,65.02,0,83,0,1.15,1.15,1.15)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv131" alpha:name="Bush_Common_131" alpha:visible="true"
+            alpha:transform="Transform3D(12.49,0.00,-59.19,0,318,0,0.90,0.90,0.90)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv132" alpha:name="Bush_Common_132" alpha:visible="true"
+            alpha:transform="Transform3D(11.95,0.00,43.32,0,84,0,1.34,1.34,1.34)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv133" alpha:name="Bush_Common_133" alpha:visible="true"
+            alpha:transform="Transform3D(45.96,0.00,30.96,0,134,0,1.37,1.37,1.37)">
+            <MeshInstance alpha:mesh="@id/m_Bush_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv134" alpha:name="Clover_2_134" alpha:visible="true"
+            alpha:transform="Transform3D(45.37,0.00,46.19,0,2,0,1.17,1.17,1.17)">
+            <MeshInstance alpha:mesh="@id/m_Clover_2"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv135" alpha:name="Fern_1_135" alpha:visible="true"
+            alpha:transform="Transform3D(6.91,0.00,-9.08,0,51,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_Fern_1"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv136" alpha:name="Clover_1_136" alpha:visible="true"
+            alpha:transform="Transform3D(2.51,0.00,-62.00,0,73,0,1.16,1.16,1.16)">
+            <MeshInstance alpha:mesh="@id/m_Clover_1"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv137" alpha:name="Plant_1_Big_137" alpha:visible="true"
+            alpha:transform="Transform3D(-34.13,0.00,-16.38,0,112,0,0.97,0.97,0.97)">
+            <MeshInstance alpha:mesh="@id/m_Plant_1_Big"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv138" alpha:name="Plant_7_138" alpha:visible="true"
+            alpha:transform="Transform3D(10.32,0.00,-59.93,0,36,0,0.93,0.93,0.93)">
+            <MeshInstance alpha:mesh="@id/m_Plant_7"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv139" alpha:name="Plant_7_Big_139" alpha:visible="true"
+            alpha:transform="Transform3D(-28.68,0.00,-30.47,0,59,0,0.94,0.94,0.94)">
+            <MeshInstance alpha:mesh="@id/m_Plant_7_Big"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv140" alpha:name="Plant_1_Big_140" alpha:visible="true"
+            alpha:transform="Transform3D(-22.20,0.00,-5.06,0,18,0,1.07,1.07,1.07)">
+            <MeshInstance alpha:mesh="@id/m_Plant_1_Big"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv141" alpha:name="Clover_2_141" alpha:visible="true"
+            alpha:transform="Transform3D(7.25,0.00,2.25,0,71,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_Clover_2"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv142" alpha:name="Plant_1_142" alpha:visible="true"
+            alpha:transform="Transform3D(-25.72,0.00,-25.06,0,295,0,1.07,1.07,1.07)">
+            <MeshInstance alpha:mesh="@id/m_Plant_1"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv143" alpha:name="Clover_2_143" alpha:visible="true"
+            alpha:transform="Transform3D(-33.57,0.00,-30.03,0,5,0,0.97,0.97,0.97)">
+            <MeshInstance alpha:mesh="@id/m_Clover_2"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv144" alpha:name="Grass_Wispy_Tall_144" alpha:visible="true"
+            alpha:transform="Transform3D(15.86,0.00,59.80,0,224,0,0.95,0.95,0.95)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv145" alpha:name="Grass_Wispy_Short_145" alpha:visible="true"
+            alpha:transform="Transform3D(14.31,0.00,4.43,0,188,0,1.07,1.07,1.07)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv146" alpha:name="Grass_Common_Tall_146" alpha:visible="true"
+            alpha:transform="Transform3D(-17.39,0.00,44.27,0,301,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv147" alpha:name="Grass_Common_Short_147" alpha:visible="true"
+            alpha:transform="Transform3D(51.89,0.00,3.54,0,229,0,1.26,1.26,1.26)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv148" alpha:name="Grass_Common_Tall_148" alpha:visible="true"
+            alpha:transform="Transform3D(-13.94,0.00,22.97,0,308,0,1.28,1.28,1.28)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv149" alpha:name="Grass_Common_Tall_149" alpha:visible="true"
+            alpha:transform="Transform3D(13.25,0.00,-8.82,0,338,0,0.93,0.93,0.93)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv150" alpha:name="Grass_Common_Tall_150" alpha:visible="true"
+            alpha:transform="Transform3D(46.66,0.00,48.79,0,294,0,1.48,1.48,1.48)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv151" alpha:name="Grass_Common_Short_151" alpha:visible="true"
+            alpha:transform="Transform3D(17.40,0.00,-57.40,0,117,0,1.30,1.30,1.30)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv152" alpha:name="Grass_Wispy_Short_152" alpha:visible="true"
+            alpha:transform="Transform3D(-40.35,0.00,-36.36,0,111,0,1.29,1.29,1.29)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv153" alpha:name="Grass_Wispy_Tall_153" alpha:visible="true"
+            alpha:transform="Transform3D(-18.34,0.00,71.24,0,64,0,1.20,1.20,1.20)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv154" alpha:name="Grass_Common_Tall_154" alpha:visible="true"
+            alpha:transform="Transform3D(-49.91,0.00,-19.03,0,223,0,1.17,1.17,1.17)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv155" alpha:name="Grass_Wispy_Short_155" alpha:visible="true"
+            alpha:transform="Transform3D(-28.23,0.00,29.06,0,33,0,1.16,1.16,1.16)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv156" alpha:name="Grass_Common_Short_156" alpha:visible="true"
+            alpha:transform="Transform3D(-44.48,0.00,25.44,0,30,0,1.28,1.28,1.28)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv157" alpha:name="Grass_Common_Short_157" alpha:visible="true"
+            alpha:transform="Transform3D(-33.71,0.00,20.58,0,181,0,0.93,0.93,0.93)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv158" alpha:name="Grass_Common_Short_158" alpha:visible="true"
+            alpha:transform="Transform3D(-20.88,0.00,-25.16,0,353,0,1.02,1.02,1.02)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv159" alpha:name="Grass_Common_Tall_159" alpha:visible="true"
+            alpha:transform="Transform3D(18.97,0.00,51.83,0,260,0,1.31,1.31,1.31)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv160" alpha:name="Grass_Wispy_Short_160" alpha:visible="true"
+            alpha:transform="Transform3D(11.93,0.00,67.21,0,323,0,1.00,1.00,1.00)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv161" alpha:name="Grass_Wispy_Tall_161" alpha:visible="true"
+            alpha:transform="Transform3D(-16.95,0.00,27.14,0,95,0,1.02,1.02,1.02)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv162" alpha:name="Grass_Wispy_Short_162" alpha:visible="true"
+            alpha:transform="Transform3D(-7.39,0.00,-48.55,0,61,0,1.44,1.44,1.44)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv163" alpha:name="Grass_Wispy_Tall_163" alpha:visible="true"
+            alpha:transform="Transform3D(-24.66,0.00,-18.99,0,209,0,1.23,1.23,1.23)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv164" alpha:name="Grass_Wispy_Tall_164" alpha:visible="true"
+            alpha:transform="Transform3D(29.78,0.00,-16.66,0,134,0,1.34,1.34,1.34)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv165" alpha:name="Grass_Common_Short_165" alpha:visible="true"
+            alpha:transform="Transform3D(-34.16,0.00,-22.90,0,186,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv166" alpha:name="Grass_Wispy_Short_166" alpha:visible="true"
+            alpha:transform="Transform3D(-8.82,0.00,-42.91,0,269,0,1.34,1.34,1.34)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv167" alpha:name="Grass_Wispy_Tall_167" alpha:visible="true"
+            alpha:transform="Transform3D(11.45,0.00,77.63,0,131,0,1.15,1.15,1.15)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Wispy_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv168" alpha:name="Grass_Common_Short_168" alpha:visible="true"
+            alpha:transform="Transform3D(42.79,0.00,13.42,0,1,0,0.91,0.91,0.91)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Short"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv169" alpha:name="Grass_Common_Tall_169" alpha:visible="true"
+            alpha:transform="Transform3D(9.36,0.00,29.07,0,108,0,1.15,1.15,1.15)">
+            <MeshInstance alpha:mesh="@id/m_Grass_Common_Tall"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv170" alpha:name="Flower_4_Group_170" alpha:visible="true"
+            alpha:transform="Transform3D(-48.82,0.00,-29.27,0,5,0,0.96,0.96,0.96)">
+            <MeshInstance alpha:mesh="@id/m_Flower_4_Group"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv171" alpha:name="Flower_3_Single_171" alpha:visible="true"
+            alpha:transform="Transform3D(-2.31,0.00,53.55,0,314,0,1.16,1.16,1.16)">
+            <MeshInstance alpha:mesh="@id/m_Flower_3_Single"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv172" alpha:name="Flower_3_Single_172" alpha:visible="true"
+            alpha:transform="Transform3D(-21.12,0.00,-5.38,0,296,0,0.92,0.92,0.92)">
+            <MeshInstance alpha:mesh="@id/m_Flower_3_Single"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv173" alpha:name="Flower_4_Group_173" alpha:visible="true"
+            alpha:transform="Transform3D(6.29,0.00,7.10,0,325,0,1.00,1.00,1.00)">
+            <MeshInstance alpha:mesh="@id/m_Flower_4_Group"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv174" alpha:name="Flower_3_Single_174" alpha:visible="true"
+            alpha:transform="Transform3D(37.85,0.00,10.33,0,198,0,0.90,0.90,0.90)">
+            <MeshInstance alpha:mesh="@id/m_Flower_3_Single"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv175" alpha:name="Flower_4_Group_175" alpha:visible="true"
+            alpha:transform="Transform3D(3.34,0.00,-57.84,0,63,0,1.23,1.23,1.23)">
+            <MeshInstance alpha:mesh="@id/m_Flower_4_Group"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv176" alpha:name="Flower_4_Group_176" alpha:visible="true"
+            alpha:transform="Transform3D(27.33,0.00,-7.62,0,2,0,1.19,1.19,1.19)">
+            <MeshInstance alpha:mesh="@id/m_Flower_4_Group"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv177" alpha:name="Flower_4_Group_177" alpha:visible="true"
+            alpha:transform="Transform3D(26.73,0.00,-32.95,0,359,0,0.97,0.97,0.97)">
+            <MeshInstance alpha:mesh="@id/m_Flower_4_Group"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv178" alpha:name="Mushroom_Laetiporus_178" alpha:visible="true"
+            alpha:transform="Transform3D(-51.81,0.00,-38.32,0,333,0,1.35,1.35,1.35)">
+            <MeshInstance alpha:mesh="@id/m_Mushroom_Laetiporus"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv179" alpha:name="Mushroom_Laetiporus_179" alpha:visible="true"
+            alpha:transform="Transform3D(-58.06,0.00,-42.13,0,334,0,1.05,1.05,1.05)">
+            <MeshInstance alpha:mesh="@id/m_Mushroom_Laetiporus"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv180" alpha:name="Mushroom_Common_180" alpha:visible="true"
+            alpha:transform="Transform3D(36.28,0.00,-22.61,0,269,0,1.37,1.37,1.37)">
+            <MeshInstance alpha:mesh="@id/m_Mushroom_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv181" alpha:name="Mushroom_Common_181" alpha:visible="true"
+            alpha:transform="Transform3D(54.12,0.00,49.56,0,307,0,1.09,1.09,1.09)">
+            <MeshInstance alpha:mesh="@id/m_Mushroom_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv182" alpha:name="Mushroom_Common_182" alpha:visible="true"
+            alpha:transform="Transform3D(-7.27,0.00,63.29,0,157,0,1.33,1.33,1.33)">
+            <MeshInstance alpha:mesh="@id/m_Mushroom_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv183" alpha:name="Mushroom_Common_183" alpha:visible="true"
+            alpha:transform="Transform3D(31.98,0.00,-25.86,0,62,0,1.18,1.18,1.18)">
+            <MeshInstance alpha:mesh="@id/m_Mushroom_Common"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv184" alpha:name="Pebble_Round_3_184" alpha:visible="true"
+            alpha:transform="Transform3D(21.15,0.00,-13.99,0,11,0,1.36,1.36,1.36)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Round_3"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv185" alpha:name="Pebble_Round_2_185" alpha:visible="true"
+            alpha:transform="Transform3D(-28.50,0.00,-32.63,0,24,0,1.39,1.39,1.39)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Round_2"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv186" alpha:name="Pebble_Square_4_186" alpha:visible="true"
+            alpha:transform="Transform3D(12.89,0.00,10.81,0,24,0,1.51,1.51,1.51)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Square_4"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv187" alpha:name="Pebble_Square_6_187" alpha:visible="true"
+            alpha:transform="Transform3D(-32.73,0.00,-15.47,0,271,0,0.87,0.87,0.87)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Square_6"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv188" alpha:name="Pebble_Square_6_188" alpha:visible="true"
+            alpha:transform="Transform3D(-2.64,0.00,40.38,0,115,0,0.96,0.96,0.96)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Square_6"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv189" alpha:name="Pebble_Round_5_189" alpha:visible="true"
+            alpha:transform="Transform3D(35.67,0.00,10.64,0,274,0,0.84,0.84,0.84)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Round_5"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv190" alpha:name="Pebble_Square_3_190" alpha:visible="true"
+            alpha:transform="Transform3D(-7.18,0.00,-6.24,0,223,0,1.48,1.48,1.48)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Square_3"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv191" alpha:name="Pebble_Square_4_191" alpha:visible="true"
+            alpha:transform="Transform3D(-15.69,0.00,-10.22,0,125,0,1.42,1.42,1.42)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Square_4"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv192" alpha:name="Pebble_Round_2_192" alpha:visible="true"
+            alpha:transform="Transform3D(13.61,0.00,-12.82,0,103,0,1.26,1.26,1.26)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Round_2"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv193" alpha:name="Pebble_Round_1_193" alpha:visible="true"
+            alpha:transform="Transform3D(37.06,0.00,-7.76,0,34,0,1.08,1.08,1.08)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Round_1"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv194" alpha:name="Pebble_Square_4_194" alpha:visible="true"
+            alpha:transform="Transform3D(33.56,0.00,-25.37,0,340,0,1.01,1.01,1.01)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Square_4"/>
+        </Mesh3D>
+        <Mesh3D alpha:id="@+id/lv195" alpha:name="Pebble_Square_3_195" alpha:visible="true"
+            alpha:transform="Transform3D(7.91,0.00,36.80,0,251,0,1.43,1.43,1.43)">
+            <MeshInstance alpha:mesh="@id/m_Pebble_Square_3"/>
+        </Mesh3D>
+        <!-- LEVEL:NODES:END -->
+        <!-- The shot's beam (hitscan): Bullet.gs fires the ray and shows this line from the weapon's Muzzle to where the camera aims. No bullet model. -->
+        <Line3D
+            alpha:id="@+id/bullet_beam"
+            alpha:name="BulletBeam"
+            alpha:visible="false"
+            alpha:worldSpace="true"
+            alpha:points="0,0,0; 0,0,-1"
+            alpha:width="0.03"
+            alpha:color="1,0.85,0.5,0.95"
+            alpha:endColor="1,0.55,0.15,0.0"
+            alpha:gradient="true"
+            alpha:additive="true"
+            alpha:capMode="round">
+            <Script alpha:src="res://scripts/Bullet.gsrc"/>
+            <Script alpha:src="res://scripts/Molotov.gsrc"/>
+        </Line3D>
+        <!-- The match HUD: this scene's own Canvas (ui/match.xml: sticks, buttons, crosshair, weapon slots, and the hidden debug panel). It is shown when the
+             scene is ready and unloaded with it. The scripts on the node decide what the widgets mean: Hud.gs (toggles, crosshair, weapon slots),
+             DebugPanel.gs (Settings button, panel rows, FPS / HP / shadow preview), DebugActions.gs (test actions). Nothing in C++ builds or wires it. -->
+        <Canvas
+            alpha:id="@+id/hud_canvas"
+            alpha:name="home"
+            alpha:renderMode="ScreenSpaceOverlay"
+            alpha:ui="hud_ui"
+            alpha:show="true">
+            <Script alpha:src="res://scripts/Hud.gsrc"/>
+            <Script alpha:src="res://scripts/Backpack.gsrc"/>
+            <Script alpha:src="res://scripts/DebugPanel.gsrc"/>
+            <Script alpha:src="res://scripts/DebugActions.gsrc"/>
+            <Script alpha:src="res://scripts/FeedbackHud.gsrc"/>
+        </Canvas>
+        <!-- The settings page: registered as the screen "settings", not shown until a script pushes it (UI.Push("settings"), from the debug panel). -->
+        <Canvas
+            alpha:id="@+id/settings_canvas"
+            alpha:name="settings"
+            alpha:renderMode="ScreenSpaceOverlay"
+            alpha:ui="settings_ui"
+            alpha:show="false">
+            <Script alpha:src="res://scripts/SettingsPage.gsrc"/>
+        </Canvas>
+    </Scene>
+</AlphaScene>

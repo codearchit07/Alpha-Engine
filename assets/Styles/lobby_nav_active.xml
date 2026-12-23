@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lobby side-rail button, panel shown: lit. -->
+<style>
+    <text color="#FFFFFF"/>
+    <vector width="72au" height="72au" viewportWidth="72" viewportHeight="72" quality="2">
+        <path pathData="M0,0 L72,0 L72,72 L0,72 Z" fillColor="#E6402308" strokeColor="#FFFFC21A" strokeWidth="3"/>
+        <path pathData="M0,0 L5,0 L5,72 L0,72 Z" fillColor="#FFFFC21A"/>
+    </vector>
+</style>

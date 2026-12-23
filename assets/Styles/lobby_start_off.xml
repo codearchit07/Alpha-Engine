@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lobby START button while it waits (not the leader / a member is not ready): the same slab, dull. -->
+<style>
+    <text color="#B9C0D0"/>
+    <vector width="320au" height="76au" viewportWidth="320" viewportHeight="76" quality="2">
+        <path pathData="M14,2 L318,2 L306,74 L2,74 Z" fillColor="#E63A3F4E" fillColor2="#E6262A36" fillAngle="90" strokeColor="#55FFFFFF" strokeWidth="2"/>
+    </vector>
+</style>

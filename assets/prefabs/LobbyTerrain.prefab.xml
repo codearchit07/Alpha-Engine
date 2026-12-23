@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlphaPrefab xmlns:alpha="https://alpha-engine.dev/xml">
+    <!-- The lobby's terrain: your .glb as a static body with a mesh collider. LobbyStage.gs instantiates it when Stages/Default.toml sets
+         Terrain = "res://prefabs/LobbyTerrain.prefab.xml". Change alpha:src to your file; scale / rotate it with the transform below. -->
+    <Resources>
+        <ArrayMesh alpha:id="@+id/terrain_mesh" alpha:src="res://Models/LobbyTerrain.glb"/>
+    </Resources>
+    <StaticBody3D
+        alpha:id="@+id/lobby_terrain"
+        alpha:name="LobbyTerrain"
+        alpha:visible="true"
+        alpha:transform="Transform3D(0,0,0,0,0,0,1,1,1)">
+        <MeshInstance alpha:mesh="@id/terrain_mesh"/>
+        <MeshCollider3D/>
+    </StaticBody3D>
+</AlphaPrefab>

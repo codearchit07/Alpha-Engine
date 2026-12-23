@@ -1,0 +1,80 @@
+# =============================================================================
+# CMakeLists.txt — compat module
+# Add this block to your existing CMakeLists.txt
+# =============================================================================
+
+# ── Compat source files ───────────────────────────────────────────────────────
+set(COMPAT_SOURCES
+    engine/compat/GPUCompat.cpp
+    engine/compat/EGLSafety.cpp
+    engine/compat/GLGuard.cpp
+    engine/compat/SafeShaderCache.cpp
+    engine/compat/RenderWatchdog.cpp
+    engine/compat/CompatRenderer.cpp
+)
+
+# ── Add to your existing target ──────────────────────────────────────────────
+# Replace 'your_game_lib' with your actual target name (e.g. 'naty', 'game', etc.)
+target_sources(your_game_lib PRIVATE ${COMPAT_SOURCES})
+
+# ── Required Android libraries ───────────────────────────────────────────────
+# These should already be linked, but confirm they are present:
+target_link_libraries(your_game_lib
+    EGL
+    GLESv2
+    GLESv3          # for GLES3 headers (falls back to GLES2 at runtime if needed)
+    android
+    log
+    jnigraphics
+)
+
+# ── GLES3 headers (needed for MRT, VAO, PBO, glDrawBuffers, etc.) ────────────
+# Android NDK includes these via find_library — make sure NDK r21+ is used.
+find_library(GLES3_LIB GLESv3)
+if(GLES3_LIB)
+    target_link_libraries(your_game_lib ${GLES3_LIB})
+endif()
+
+# ── Thread support (for RenderWatchdog) ──────────────────────────────────────
+find_package(Threads REQUIRED)
+target_link_libraries(your_game_lib Threads::Threads)
+
+# ── Include paths ─────────────────────────────────────────────────────────────
+target_include_directories(your_game_lib PRIVATE
+    engine/compat
+    engine
+)
+
+# =============================================================================
+# Full CMakeLists.txt example (if starting fresh)
+# =============================================================================
+
+cmake_minimum_required(VERSION 3.18)
+project(AlphaEngine)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Aggressive warnings off for release; keep for debug
+if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+    add_compile_options(-Wall -Wextra -Wshadow)
+endif()
+
+# Undefined behavior sanitizer in debug builds catches driver API misuse
+if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+    add_compile_options(-fsanitize=undefined)
+    add_link_options(-fsanitize=undefined)
+endif()
+
+file(GLOB_RECURSE ENGINE_SOURCES
+    "engine/*.cpp"
+    "core/*.cpp"
+    "*.cpp"
+)
+
+add_library(game SHARED ${ENGINE_SOURCES})
+
+target_link_libraries(game
+    android log EGL GLESv2 GLESv3 jnigraphics
+    Threads::Threads
+)

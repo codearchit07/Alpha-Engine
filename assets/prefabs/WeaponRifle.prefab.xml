@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AlphaPrefab xmlns:alpha="https://alpha-engine.dev/xml">
+    <Resources>
+        <ArrayMesh alpha:id="@+id/weapon_mesh" alpha:src="res://Models/Ak-47.glb"/>
+    </Resources>
+    <Mesh3D alpha:id="@+id/weapon" alpha:name="WeaponRifle">
+        <MeshInstance alpha:mesh="@id/weapon_mesh" alpha:pivot="center"/>
+        <!-- The muzzle: an empty node at the tip of the barrel. A shot's beam (Bullet.gs) starts here. Move it with the Transform3D position
+             (x,y,z in the weapon model's own space) until the beam leaves the barrel. -->
+        <NodeObject alpha:name="Muzzle" alpha:transform="Transform3D(0,0,-0.75,0,0,0,1,1,1)"/>
+    </Mesh3D>
+</AlphaPrefab>

@@ -1,0 +1,4 @@
+[MatchSetup]
+
+Mode = "deathmatch"
+FriendlyFire = false

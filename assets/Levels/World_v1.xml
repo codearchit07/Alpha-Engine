@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  World scene (format: <AlphaScene>, see cpp/world/SceneLoader.cpp).
+  * No "solid" attribute: a node collides only through its collider child (Box / Sphere / Capsule / MeshCollider3D).
+  * <Character3D> is a REAL node (no template flag). game.data's participants adopt it (the first one becomes it) or
+    Instantiate (clone) it (every other one).
+  * A bone-attached node's <Transform> is relative to the BONE (it turns with the hand).
+-->
+<AlphaScene
+    xmlns:alpha="https://alpha-engine.dev/xml"
+    alpha:name="World">
+
+    <Environment
+        alpha:id="@+id/environment"
+        alpha:name="Environment"
+        alpha:skybox="assets://Images/skyBox.jpeg"/>
+
+    <Light3D
+        alpha:id="@+id/scene_lights"
+        alpha:name="SceneLights"
+        alpha:source="assets://world.lgt"/>
+
+    <!-- The character: a pure Character3D. Player = this node, enemies = clones of it. -->
+    <Character3D
+        alpha:id="@+id/player_character"
+        alpha:name="PlayerCharacter">
+
+        <Mesh3D
+            alpha:src="assets://Animation/Character.gltf"
+            alpha:rig="humanoid"/>
+
+        <CapsuleCollider3D
+            alpha:radius="0.3"
+            alpha:height="1.7"
+            alpha:center="0,0.9,0"/>
+
+    </Character3D>
+
+    <!-- Runtime camera attachment -->
+    <Camera3D
+        alpha:id="@+id/main_camera"
+        alpha:name="MainCamera"
+        alpha:inheritRotation="false">
+
+        <Transform
+            alpha:position="0,0,0"
+            alpha:rotation="0,0,0"
+            alpha:scale="1,1,1"/>
+
+    </Camera3D>
+
+    <!-- Weapon attachment (follows the player's right hand bone) -->
+    <Capsule3D
+        alpha:id="@+id/weapon"
+        alpha:name="Weapon"
+        alpha:visible="true"
+        alpha:noBatch="true"
+        alpha:color="0.18,0.18,0.2"
+        alpha:attachTo="Player"
+        alpha:attachBone="mixamorig:RightHand">
+
+        <Transform
+            alpha:position="0,0,0"
+            alpha:rotation="90,0,0"
+            alpha:scale="0.06,0.25,0.06"/>
+
+    </Capsule3D>
+
+    <!-- Ground -->
+    <Cube3D
+        alpha:id="@+id/ground"
+        alpha:name="Ground"
+        alpha:color="0.745,0.510,0.255"
+        alpha:visible="true">
+
+        <Transform
+            alpha:position="0,-0.5,0"
+            alpha:rotation="0,0,0"
+            alpha:scale="100,1,100"/>
+
+        <!-- the cube's own triangles: swept + stable floor (a Box slab can be tunnelled by a long fall) -->
+        <MeshCollider3D/>
+
+    </Cube3D>
+
+    <!-- Static environment object -->
+    <StaticBody3D
+        alpha:id="@+id/peak"
+        alpha:name="Peak"
+        alpha:visible="true">
+
+        <Transform
+            alpha:position="0,-1,-22"
+            alpha:rotation="0,0,0"
+            alpha:scale="1.5,1.5,1.5"/>
+
+        <Mesh3D alpha:src="assets://Models/Peak_House.glb"/>
+        <MeshCollider3D/>
+
+    </StaticBody3D>
+
+    <!-- Tree -->
+    <StaticBody3D
+        alpha:id="@+id/tree"
+        alpha:name="Tree"
+        alpha:visible="true">
+
+        <Transform
+            alpha:position="20,0,-50"
+            alpha:rotation="0,0,0"
+            alpha:scale="1,1,1"/>
+
+        <Mesh3D alpha:src="assets://Models/Tree_LOD85.glb"/>
+
+        <CapsuleCollider3D
+            alpha:radius="0.4"
+            alpha:height="4"
+            alpha:center="0,2,0"/>
+
+    </StaticBody3D>
+
+</AlphaScene>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lobby READY button when ready: bright, outlined. -->
+<style>
+    <text color="#04210F"/>
+    <vector width="200au" height="52au" viewportWidth="200" viewportHeight="52" quality="2">
+        <path pathData="M10,2 L198,2 L190,50 L2,50 Z" fillColor="#FF7BFFC0" fillColor2="#FF2BD184" fillAngle="90" strokeColor="#FFFFFFFF" strokeWidth="3"/>
+    </vector>
+</style>

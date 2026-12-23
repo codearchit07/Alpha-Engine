@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Weapon slot: a see-through dark rectangle, sharp corners, no border (the weapon picture and ammo are views on top of it, match.xml). -->
+<style>
+    <text color="#FFFFFF"/>
+    <vector width="160au" height="64au" viewportWidth="160" viewportHeight="64" quality="2">
+        <path pathData="M0,0 L160,0 L160,64 L0,64 Z" fillColor="#85111826"/>
+    </vector>
+</style>

@@ -1,0 +1,6 @@
+[ScopeData]
+# the weapon's own sights (used when a weapon lists no scope)
+Label = "IRON"
+Zoom = 1.4
+Overlay = ""
+HideCrosshair = false

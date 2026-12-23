@@ -1,0 +1,25 @@
+[molotov_bottle]
+# The flying bottle: ONE spinning sprite re-emitted every step by Molotov.gs (its life is a few frames, so the trail of copies reads as one bottle).
+# Sprite: assets/molotov_bottle.png.
+Texture = "molotov_bottle.png"
+Additive = false
+DepthTest = true
+CountMin = 1
+CountMax = 1
+LifeMin = 0.06
+LifeMax = 0.08
+ScaleMin = 0.30
+ScaleMax = 0.30
+ScaleEnd = 1.0
+SpeedMin = 0.0
+SpeedMax = 0.0
+Spread = 0.0
+Gravity = 0.0
+Drag = 0.0
+SpinMin = 360.0
+SpinMax = 540.0
+ColorA = [1.0, 1.0, 1.0]
+ColorB = [1.0, 1.0, 1.0]
+AlphaStart = 1.0
+AlphaEnd = 1.0
+Radius = 0.0

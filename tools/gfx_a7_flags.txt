@@ -1,0 +1,19 @@
+# Compile flags of cpp/buildA7.sh (CXXFLAGS array) that matter to the graphics module, one per line: "<who> <flag>".
+# who = common (every compiler) | clang (clang-only warning switches). Paths (-I...) and -DSTBI_NO_THREAD_LOCALS are irrelevant to the
+# module and are not listed. tools/validate_gfx_platform.sh fails with DRIFT when buildA7.sh gains or loses a flag that is not
+# mirrored here, so the validated flags can never silently diverge from the real build.
+# Dev-only default flag: -DALPHA_DEBUG_LOG (RELEASE=1 drops it); optional: -DALPHA_GL_CHECK; -O0 with FAST=1.
+common -fPIC
+common -std=c++17
+common -O2
+common -ffast-math
+common -fvisibility=hidden
+common -ffunction-sections
+common -fdata-sections
+common -D__ANDROID_API__=24
+common -pthread
+common -DALPHA_DEBUG_LOG
+clang -Wno-macro-redefined
+clang -Wno-nan-infinity-disabled
+clang -Wno-deprecated-literal-operator
+clang -Wno-unqualified-std-cast-call

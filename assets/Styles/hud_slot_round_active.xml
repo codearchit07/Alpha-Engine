@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The throwable in hand: the same circle with a yellow stroke on its border. -->
+<style>
+    <text color="#FFFFFF"/>
+    <vector width="64au" height="64au" viewportWidth="64" viewportHeight="64" quality="2">
+        <path pathData="M32,3 A29,29 0 1 1 31.99,3 Z" fillColor="#85111826" strokeColor="#FFFFC21A" strokeWidth="3"/>
+    </vector>
+</style>

@@ -1,0 +1,290 @@
+// =============================================================================
+// INTEGRATION PATCH — How to wire the compat layer into your existing engine
+// =============================================================================
+//
+// This file shows the EXACT changes needed in app/AndroidEntry.cpp, Engine.cpp, and
+// TextureCache.cpp to adopt the compatibility framework.
+//
+// Search for each "CHANGE:" block and apply it to the corresponding file.
+// =============================================================================
+
+
+// ─────────────────────────────────────────────────────────────────────────────
+// FILE: app/AndroidEntry.cpp
+// ─────────────────────────────────────────────────────────────────────────────
+
+/*
+CHANGE 1: Add includes at top of app/AndroidEntry.cpp
+*/
+#include "compat/CompatRenderer.h"
+#include "compat/GLGuard.h"
+#include "compat/SafeShaderCache.h"
+
+/*
+CHANGE 2: Replace Java_com_alpha_naty_Qua_init with this safe version.
+          Old: initRenderer() — no validation, could crash on broken GPU.
+          New: CompatRenderer::boot() — full safety chain.
+*/
+extern "C" JNIEXPORT void JNICALL
+Java_com_alpha_naty_Qua_init(JNIEnv* env, jobject obj,
+                              jobject am, jobject act, jfloat d) {
+    DP::density = d;
+    gActivity   = env->NewGlobalRef(act);
+    gAssetMgr   = AAssetManager_fromJava(env, am);
+
+    static const char* kBasePath =
+        "/storage/emulated/0/Android/data/com.alpha.naty";
+
+    // ── Memory manager first (no GL dependency) ───────────────────────────
+    MemoryManager_init();
+
+    // ── Safe renderer boot (replaces raw initRenderer()) ─────────────────
+    // This runs: EGL validation → GPU probe → tier select → shader cache init
+    // → watchdog start.  On failure it shows a dialog and returns ok=false.
+    CompatRenderer::BootResult boot =
+        CompatRenderer::boot(env, gActivity, gAssetMgr, 0, 0, kBasePath);
+
+    if (!boot.ok) {
+        // Dialog already shown by CompatRenderer::boot().
+        // Do NOT proceed — flag engine as stopped.
+        gAppState = AppState::STOPPED;
+        LOGE("Engine boot FAILED — environment unsupported");
+        return;
+    }
+
+    // Log which tier we're running
+    const char* tierStr[] = {"TIER_0 (Safe)", "TIER_1 (Reduced)", "TIER_2 (Full)"};
+    LOGI("Renderer tier: %s", tierStr[(int)boot.tier]);
+
+    // ── Existing init code continues normally ─────────────────────────────
+    // (font loading, asset cache, etc. — unchanged)
+
+    AAsset* fa = AAssetManager_open(gAssetMgr, "font.ttf", AASSET_MODE_STREAMING);
+    if (!fa) { LOGE("font.ttf missing"); }
+    else {
+        size_t sz = AAsset_getLength(fa);
+        unsigned char* fb = new unsigned char[sz];
+        AAsset_read(fa, fb, sz); AAsset_close(fa);
+        FONTS.loadData(fb, sz); delete[] fb;
+        FONTS.small(); FONTS.body(); FONTS.medium(); FONTS.large(); FONTS.title();
+    }
+
+    AssetCache_init(kBasePath);
+    gAppState = AppState::STOPPED;
+    sLastTime = std::chrono::steady_clock::now();
+    LOGI("init done");
+}
+
+/*
+CHANGE 3: Replace Java_com_alpha_naty_Qua_reinit with safe reboot.
+*/
+extern "C" JNIEXPORT void JNICALL
+Java_com_alpha_naty_Qua_reinit(JNIEnv* env, jobject) {
+    CompatRenderer::BootResult r = CompatRenderer::reboot(env, gActivity);
+    if (!r.ok) {
+        LOGE("reinit: reboot failed — %s", r.failReason.c_str());
+        return;
+    }
+    FONTS.reloadAllTextures();
+    TEXTURES.reuploadAll();
+    uiOnGLContextRestored();
+    MARK_DIRTY;
+}
+
+/*
+CHANGE 4: Replace Java_com_alpha_naty_Qua_render frame loop with watchdog hooks.
+*/
+extern "C" JNIEXPORT void JNICALL
+Java_com_alpha_naty_Qua_render(JNIEnv*, jobject) {
+    float dt = getDt(); gFrameDt = dt;
+    MemoryManager_beginFrame();
+
+    if (!gInitialized) {
+        if (gScreenW <= 1 || gScreenH <= 1) return;
+        onStart();
+        gAppState    = AppState::RUNNING;
+        sLastTime    = std::chrono::steady_clock::now();
+        gInitialized = true;
+        LOGI("lazy-init done");
+    }
+    if (gAppState != AppState::RUNNING) return;
+    if (gNeedsBuildScene) { buildScene(); gNeedsBuildScene = false; }
+
+    // ── COMPAT: frame begin check ─────────────────────────────────────────
+    if (!CompatRenderer::frameBegin()) return; // skip frame on hang recovery
+
+    tick(dt);
+    onRender();
+
+    // ── COMPAT: frame end ─────────────────────────────────────────────────
+    CompatRenderer::frameEnd();
+}
+
+/*
+CHANGE 5: Shutdown in onDestroy.
+*/
+static void onDestroy() {
+    ScriptSystem::DestroyAll(); TDWorld::destroy();
+    TEXTURES.destroyAll();
+    CompatRenderer::shutdown();   // replaces ProgramCache_destroy()
+    AssetCache_destroy();
+    MemoryManager_destroy();
+    if (gActivity) {
+        JNIEnv* env = nullptr;
+        if (gJVM && gJVM->GetEnv((void**)&env, JNI_VERSION_1_6) == JNI_OK)
+            env->DeleteGlobalRef(gActivity);
+        gActivity = nullptr;
+    }
+    gPlayerScript = nullptr; gCameraScript = nullptr;
+    gAppState = AppState::STOPPED;
+}
+
+
+// ─────────────────────────────────────────────────────────────────────────────
+// FILE: engine/TextureCache.cpp  — safe GL upload patch
+// ─────────────────────────────────────────────────────────────────────────────
+
+/*
+CHANGE 6: Replace uploadToGL() with GLGuard version.
+
+OLD:
+    GLuint id = 0;
+    glGenTextures(1, &id);
+    glBindTexture(GL_TEXTURE_2D, id);
+    ...
+    glTexImage2D(...);
+    return id;
+
+NEW:
+*/
+#include "compat/GLGuard.h"
+
+GLuint TextureCache::uploadToGL(const unsigned char* px, int w, int h) {
+    // GLGuard validates dimensions, clamps to driver max, checks for GL errors.
+    // Returns 0 instead of crashing on broken texture driver.
+    return GLGuard::safeUploadTexture(px, w, h, GL_RGBA, GL_UNSIGNED_BYTE,
+                                      "TextureCache::upload");
+}
+
+
+// ─────────────────────────────────────────────────────────────────────────────
+// FILE: engine/ShaderCache.cpp  — safe compile/link patch
+// ─────────────────────────────────────────────────────────────────────────────
+
+/*
+CHANGE 7: Replace compileShader/linkProgram in ShaderCache with GLGuard versions.
+
+OLD:
+    GLuint s = glCreateShader(type);
+    ...
+    glCompileShader(s);
+    ...
+
+NEW:
+*/
+#include "compat/GLGuard.h"
+#include "compat/SafeShaderCache.h"
+
+GLuint ShaderCache::compileShader(GLenum type, const char* src) {
+    return GLGuard::safeCompileShader(type, src, "ShaderCache");
+}
+
+GLuint ShaderCache::linkProgram(GLuint vert, GLuint frag) {
+    // safeLinkProgram owns vert/frag and deletes them regardless of outcome.
+    return GLGuard::safeLinkProgram(vert, frag, "ShaderCache");
+}
+
+// Optionally route all getShader() calls through SafeShaderCache:
+ShaderProgram* ShaderCache::getShader(const char* vertSrc, const char* fragSrc) {
+    // Use SafeShaderCache for disk binary + source fallback
+    auto r = SafeShaderCache::getProgram(vertSrc, fragSrc, "ShaderCache::getShader");
+    if (!r.prog) {
+        // Fallback: try minimal safe shaders
+        r = SafeShaderCache::getProgram(
+            SafeShaderCache::getFallbackVertSrc(),
+            SafeShaderCache::getFallbackFragSrc(),
+            "ShaderCache::FALLBACK");
+    }
+    if (!r.prog) return nullptr;
+
+    std::string key = makeKey(vertSrc, fragSrc);
+    Entry& e = cache[key];
+    e.vertSrc    = vertSrc;
+    e.fragSrc    = fragSrc;
+    e.prog.id    = r.prog;
+    e.prog.refCount = 1;
+    return &e.prog;
+}
+
+
+// ─────────────────────────────────────────────────────────────────────────────
+// FILE: engine/ProgramCache.cpp  — binary cache guard patch
+// ─────────────────────────────────────────────────────────────────────────────
+
+/*
+CHANGE 8: In ProgramCache_getProgram, add tier check before binary load.
+
+Add at the top of ProgramCache_getProgram():
+*/
+#include "compat/CompatRenderer.h"
+
+GLuint ProgramCache_getProgram(const char* vertSrc, const char* fragSrc,
+                                const char* debugName) {
+    // If compat layer disabled binary cache (emulator / known broken driver),
+    // skip disk lookup entirely and go straight to source compile.
+    if (!CompatRenderer::isEnabled("shaderCache")) {
+        return compileAndLink(vertSrc, fragSrc, debugName);
+    }
+    // ... rest of original ProgramCache_getProgram unchanged
+}
+
+
+// ─────────────────────────────────────────────────────────────────────────────
+// FILE: engine/LightSystem.cpp (or wherever shadows are set up)
+// ─────────────────────────────────────────────────────────────────────────────
+
+/*
+CHANGE 9: Gate shadow FBO creation behind capability check.
+
+OLD:
+    glGenFramebuffers(1, &shadowFBO);
+    ...
+
+NEW:
+*/
+#include "compat/CompatRenderer.h"
+#include "compat/GLGuard.h"
+
+void LightSystem::initShadowMap() {
+    if (!CompatRenderer::isEnabled("shadows")) {
+        LOGI("LightSystem: shadows disabled by compat layer");
+        shadowFBO = 0;
+        return;
+    }
+    shadowFBO = GL_GUARD_FBO("ShadowMap");
+    if (!shadowFBO) {
+        LOGE("LightSystem: shadow FBO creation failed — disabling shadows");
+        return;
+    }
+    // ... rest of shadow setup
+}
+
+
+// ─────────────────────────────────────────────────────────────────────────────
+// FILE: buildScene() or wherever render targets are set up
+// ─────────────────────────────────────────────────────────────────────────────
+
+/*
+CHANGE 10: Scale atlas and texture sizes to tier.
+
+OLD:
+    int atlasSize = 2048;
+
+NEW:
+*/
+void buildScene() {
+    int atlasSize = CompatRenderer::getMaxAtlasSize();   // 512/1024/2048 by tier
+    int texMax    = CompatRenderer::getMaxTextureSize();  // clamped to driver max
+    LOGI("buildScene: atlas=%d texMax=%d", atlasSize, texMax);
+    // ... use atlasSize for all texture atlas allocation
+}

@@ -1,0 +1,24 @@
+[molotov_splash]
+# The bottle breaking: a burst of green flame thrown out of the impact point (Molotov.gs). Sprite: assets/fire_blob.png.
+Texture = "fire_blob.png"
+Additive = true
+DepthTest = true
+CountMin = 28
+CountMax = 36
+LifeMin = 0.40
+LifeMax = 0.80
+ScaleMin = 0.50
+ScaleMax = 1.00
+ScaleEnd = 0.30
+SpeedMin = 2.0
+SpeedMax = 6.0
+Spread = 85.0
+Gravity = 1.0
+Drag = 2.0
+SpinMin = -90.0
+SpinMax = 90.0
+ColorA = [0.15, 0.85, 0.10]
+ColorB = [0.70, 1.00, 0.30]
+AlphaStart = 1.0
+AlphaEnd = 0.0
+Radius = 0.25

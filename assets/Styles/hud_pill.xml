@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top-bar buttons (Settings, Backpack, Store): a translucent pill. -->
+<style>
+    <background color="#B3111822" cornerRadius="26au"/>
+    <pressed color="#D91B2535"/>
+    <text color="#F1F5F9"/>
+</style>

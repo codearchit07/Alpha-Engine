@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The settings page : a full page that opens over the lobby / HUD. Header [< Back | title] and a
+  scrolling list: debug switches (DebugActions.gs polls settings-sw1..3), rendering / HUD check boxes (SettingsPage.gs: settings-cb1..5 -> the engine's
+  HUD / debug flags by name), and one-shot test actions (DebugActions.gs polls btn-full-heal / btn-kill-enemies / btn-respawn).
+  Sizes are AU (1 dp = 2 AU). The page is a vertical layout: the header, then the list taking the rest of the screen.
+-->
+<Canvas
+    xmlns:alpha="http://schemas.alphaengine.dev/ui"
+    alpha:id="@+id/settings"
+    alpha:renderMode="ScreenSpaceOverlay"
+    alpha:width="match_parent"
+    alpha:height="match_parent"
+    alpha:orientation="vertical"
+    alpha:paddingTop="72au"
+    alpha:bgColor="#070B12">
+
+    <LinearLayout
+        alpha:id="@+id/settings-header"
+        alpha:width="match_parent"
+        alpha:height="72au"
+        alpha:orientation="horizontal"
+        alpha:paddingTop="0au"
+        alpha:paddingRight="32au"
+        alpha:paddingBottom="0au"
+        alpha:paddingLeft="32au"
+        alpha:spacing="16au">
+        <Button
+            alpha:id="@+id/settings-back"
+            alpha:width="160au"
+            alpha:height="match_parent"
+            alpha:layoutGravity="center_vertical"
+            alpha:cornerRadius="0au"
+            alpha:glass="true"
+            alpha:text="&lt; Back"
+            alpha:bgColor="#D90D1B3E"
+            alpha:borderColor="#803D5AFE"
+            alpha:borderWidth="2au"/>
+        <TextView
+            alpha:id="@+id/settings-title"
+            alpha:width="0au"
+            alpha:weight="1"
+            alpha:height="match_parent"
+            alpha:layoutGravity="center_vertical"
+            alpha:text="Settings"
+            alpha:textColor="#90CAF9"
+            alpha:textSize="20sp"
+            alpha:wrap="false"/>
+    </LinearLayout>
+
+    <ScrollView
+        alpha:id="@+id/settings-scroll"
+        alpha:width="match_parent"
+        alpha:height="0au"
+        alpha:weight="1"
+        alpha:bgColor="#00000000"
+        alpha:orientation="vertical"
+        alpha:padding="32au"
+        alpha:spacing="16au">
+            <TextView
+                alpha:id="@+id/settings-switch-label"
+                alpha:width="match_parent"
+                alpha:height="56au"
+                alpha:text="Debug"
+                alpha:textColor="#546E7A"
+                alpha:textSize="12sp"
+                alpha:wrap="false"/>
+            <LinearLayout
+                alpha:id="@+id/settings-sw-row1"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:orientation="horizontal"
+                alpha:paddingTop="0au"
+                alpha:paddingRight="16au"
+                alpha:paddingBottom="0au"
+                alpha:paddingLeft="16au"
+                alpha:spacing="24au">
+                <TextView
+                    alpha:id="@+id/settings-sw-label1"
+                    alpha:width="0au"
+                    alpha:weight="1"
+                    alpha:height="match_parent"
+                    alpha:layoutGravity="center_vertical"
+                    alpha:text="God Mode (No Damage)"
+                    alpha:textColor="@color/text"
+                    alpha:textSize="14sp"
+                    alpha:wrap="false"/>
+                <Switch
+                    alpha:id="@+id/settings-sw1"
+                    alpha:width="104au"
+                    alpha:height="60au"
+                    alpha:layoutGravity="center_vertical"
+                    alpha:checked="false"
+                    alpha:trackOn="@color/danger"
+                    alpha:trackOff="#29FFFFFF"/>
+            </LinearLayout>
+            <LinearLayout
+                alpha:id="@+id/settings-sw-row2"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:orientation="horizontal"
+                alpha:paddingTop="0au"
+                alpha:paddingRight="16au"
+                alpha:paddingBottom="0au"
+                alpha:paddingLeft="16au"
+                alpha:spacing="24au">
+                <TextView
+                    alpha:id="@+id/settings-sw-label2"
+                    alpha:width="0au"
+                    alpha:weight="1"
+                    alpha:height="match_parent"
+                    alpha:layoutGravity="center_vertical"
+                    alpha:text="No Recoil"
+                    alpha:textColor="@color/text"
+                    alpha:textSize="14sp"
+                    alpha:wrap="false"/>
+                <Switch
+                    alpha:id="@+id/settings-sw2"
+                    alpha:width="104au"
+                    alpha:height="60au"
+                    alpha:layoutGravity="center_vertical"
+                    alpha:checked="false"
+                    alpha:trackOn="@color/warn"
+                    alpha:trackOff="#29FFFFFF"/>
+            </LinearLayout>
+            <LinearLayout
+                alpha:id="@+id/settings-sw-row3"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:orientation="horizontal"
+                alpha:paddingTop="0au"
+                alpha:paddingRight="16au"
+                alpha:paddingBottom="0au"
+                alpha:paddingLeft="16au"
+                alpha:spacing="24au">
+                <TextView
+                    alpha:id="@+id/settings-sw-label3"
+                    alpha:width="0au"
+                    alpha:weight="1"
+                    alpha:height="match_parent"
+                    alpha:layoutGravity="center_vertical"
+                    alpha:text="Aim Assist"
+                    alpha:textColor="@color/text"
+                    alpha:textSize="14sp"
+                    alpha:wrap="false"/>
+                <Switch
+                    alpha:id="@+id/settings-sw3"
+                    alpha:width="104au"
+                    alpha:height="60au"
+                    alpha:layoutGravity="center_vertical"
+                    alpha:checked="true"
+                    alpha:trackOn="@color/accent"
+                    alpha:trackOff="#29FFFFFF"/>
+            </LinearLayout>
+            <TextView
+                alpha:id="@+id/settings-slider-label"
+                alpha:width="match_parent"
+                alpha:height="56au"
+                alpha:text="Rendering"
+                alpha:textColor="#546E7A"
+                alpha:textSize="12sp"
+                alpha:wrap="false"/>
+            <Checkbox
+                alpha:id="@+id/settings-cb1"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:text="Show FPS"
+                alpha:textColor="@color/text"/>
+            <Checkbox
+                alpha:id="@+id/settings-cb2"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:text="Show HP"
+                alpha:textColor="@color/text"/>
+            <Checkbox
+                alpha:id="@+id/settings-cb3"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:text="Shadow Debug View"
+                alpha:textColor="@color/text"/>
+            <Checkbox
+                alpha:id="@+id/settings-cb4"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:text="Show Hitboxes"
+                alpha:textColor="@color/text"/>
+            <Checkbox
+                alpha:id="@+id/settings-cb5"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:text="Show Profiler"
+                alpha:textColor="@color/text"/>
+            <TextView
+                alpha:id="@+id/settings-check-label"
+                alpha:width="match_parent"
+                alpha:height="56au"
+                alpha:text="Test Actions"
+                alpha:textColor="#546E7A"
+                alpha:textSize="12sp"
+                alpha:wrap="false"/>
+            <Button
+                alpha:id="@+id/btn-full-heal"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:cornerRadius="0au"
+                alpha:text="Full Heal"
+                alpha:bgColor="#E61B5E20"/>
+            <Button
+                alpha:id="@+id/btn-kill-enemies"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:cornerRadius="0au"
+                alpha:text="Kill All Enemies"
+                alpha:bgColor="#E68E0000"/>
+            <Button
+                alpha:id="@+id/btn-respawn"
+                alpha:width="match_parent"
+                alpha:height="88au"
+                alpha:cornerRadius="0au"
+                alpha:text="Reset Player Position"
+                alpha:bgColor="#E60D47A1"/>
+    </ScrollView>
+</Canvas>

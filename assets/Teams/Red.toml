@@ -1,0 +1,7 @@
+[TeamData]
+
+Order = 1
+Id = 2
+TeamName = "Red"
+Color = [1.0, 0.3, 0.25]
+SpawnPos = [0.0, 0.0, 20.0]

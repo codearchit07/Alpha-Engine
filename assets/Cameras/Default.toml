@@ -1,0 +1,18 @@
+[CameraData]
+
+Order = 0
+FovHorizontal = 60.0
+FovMinVertical = 50.0
+FovMaxVertical = 60.0
+RightOffset = 0.250
+RightOffsetADS = 0.250
+EyeHeight = 1.72
+Distance = 2.4
+DistanceADS = 0
+AdsForwardPush = 0.0
+AdsSpeed = 0.35
+DefaultScope = "ScopeIron"
+SpringArmRetractSpeed = 0.25
+SpringArmExtendSpeed = 0.12
+MinDistance = 0.0
+Clearance = 0.2

@@ -1,0 +1,14 @@
+[SensitivityData]
+# radians per dragged pixel (left / right, up / down). Lower = slower camera.
+HipFireHorizontal = 0.0032
+HipFireVertical = 0.0032
+AdsHorizontal = 0.0030
+AdsVertical = 0.0030
+Scope2XHorizontal = 0.0024
+Scope2XVertical = 0.0024
+Scope4XHorizontal = 0.0016
+Scope4XVertical = 0.0016
+Scope8XHorizontal = 0.0009
+Scope8XVertical = 0.0009
+# while the fire stick is held and dragged (x the weapon's AimScale)
+FireDragScale = 0.8

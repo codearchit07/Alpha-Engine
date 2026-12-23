@@ -1,0 +1,25 @@
+[hit_spark]
+# A quick bright flash + sparks ON the target where a bullet lands (Particles.Burst("hit_spark", position, direction); Bullet.gs, [Export] hit.effect3).
+Texture = "fire_blob.png"
+Additive = true
+DepthTest = true
+CountMin = 8
+CountMax = 12
+LifeMin = 0.12
+LifeMax = 0.25
+ScaleMin = 0.08
+ScaleMax = 0.18
+ScaleEnd = 0.2
+SpeedMin = 1.5
+SpeedMax = 3.5
+Spread = 60.0
+Forward = 0.6
+Gravity = 3.0
+Drag = 4.0
+SpinMin = 0.0
+SpinMax = 0.0
+ColorA = [1.0, 0.85, 0.35]
+ColorB = [1.0, 0.45, 0.10]
+AlphaStart = 1.0
+AlphaEnd = 0.0
+Radius = 0.03

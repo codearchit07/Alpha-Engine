@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+  Lobby scene (format: <AlphaScene alpha:type="Scene">, see cpp/world/SceneParseV2.h; registered in assets/scenes.json).
+  Its own scene file: a stage, a light, a camera. The party's characters are built by LobbyStage.gs (Scene.Spawn...) in a row at
+  Session.Stage (the origin); LobbyCamera.gs points the camera at them. The lobby UI is this scene's Canvas "lobby" (ui/lobby.xml, LobbyScreen.gs).
+  START loads the World scene (Single: this scene is unloaded).
+-->
+<AlphaScene
+    xmlns:alpha="https://alpha-engine.dev/xml"
+    alpha:type="Scene">
+
+    <Resources>
+        <CanvasXml
+            alpha:id="@+id/lobby_canvas"
+            alpha:src="res://ui/lobby.xml"/>
+        <CanvasXml
+            alpha:id="@+id/loading_canvas"
+            alpha:src="res://ui/loading.xml"/>
+        <Texture2D
+            alpha:id="@+id/sky_tex"
+            alpha:src="res://Images/skyBox.jpeg"/>
+    </Resources>
+
+    <Scene alpha:name="Lobby">
+
+        <SkyBox alpha:texture="@id/sky_tex"/>
+
+        <Light3D
+            alpha:id="@+id/scene_lights"
+            alpha:name="SceneLights"
+            alpha:source="res://world.lgt"/>
+
+        <!-- The camera; LobbyCamera.gs places and aims it every frame -->
+        <Camera3D
+            alpha:id="@+id/main_camera"
+            alpha:name="MainCamera"
+            alpha:fovDefault="1.05"
+            alpha:distance="3.2"
+            alpha:rightOffset="0.383"
+            alpha:eyeHeight="1.56"
+            alpha:maxPitch="0.98"
+            alpha:minPitch="-1.3"
+            alpha:inheritRotation="false"
+            alpha:transform="Transform3D(0,1.5,4.2,0,0,0,1,1,1)">
+            <Script alpha:src="res://scripts/LobbyCamera.gsrc"/>
+        </Camera3D>
+
+        <!-- The loading screen (ui/loading.xml + Loading.gs): an overlay canvas that stays alive across scene loads. It is declared once, here, in the
+             first scene; no other scene needs it. -->
+        <Canvas
+            alpha:id="@+id/loading_canvas_node"
+            alpha:name="loading"
+            alpha:renderMode="ScreenSpaceOverlay"
+            alpha:ui="loading_canvas"
+            alpha:overlay="true"
+            alpha:persistent="true"/>
+
+        <!-- The lobby UI: this scene's own Canvas (ui/lobby.xml, shown when the scene is ready, unloaded with the scene) and the scripts that run on it:
+             LobbyScreen.gs drives the lobby UI, LobbyStage.gs spawns the party's characters on the stage. -->
+        <Canvas
+            alpha:id="@+id/lobby_canvas_node"
+            alpha:name="lobby"
+            alpha:renderMode="ScreenSpaceOverlay"
+            alpha:ui="lobby_canvas"
+            alpha:show="true">
+            <Script alpha:src="res://scripts/LobbyScreen.gsrc"/>
+            <Script alpha:src="res://scripts/LobbyStage.gsrc"/>
+        </Canvas>
+
+        <!-- The stage the characters stand on: ONE flat quad (2 triangles) 9 x 6 m at y = 0, not a thin cube slab (12 triangles, 6 faces nobody sees) -->
+        <Quad3D
+            alpha:id="@+id/stage"
+            alpha:name="Stage"
+            alpha:visible="true"
+            alpha:color="0.16,0.17,0.21"
+            alpha:size="9,6"
+            alpha:transform="Transform3D(0,0,0,0,0,0,1,1,1)"/>
+
+    </Scene>
+</AlphaScene>

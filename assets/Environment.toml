@@ -1,0 +1,61 @@
+[Environment]
+# The look of a scene: sun, ambient, fog, sky, surface response, grading and post effects. A scene opts in with
+#   <Environment alpha:config="Environment"/>        (World_Scene.xml; the name is this file, assets/Environment.toml)
+# and EVERY key below overrides what world.lgt (the lights) and engine_config.toml [Graphics] say. Delete a key to fall back to them.
+# Unloading the scene restores the engine_config.toml look, so a scene without <Environment> (the lobby) is not affected.
+
+[Lighting]
+# Cinematic "golden hour": a low warm sun (long soft shadows, form on the models), a cool blue sky fill, green bounce from the grass, warm-blue haze
+# that thickens with distance (depth), a gentle filmic grade (contrast, warm tint) and a light vignette. Bloom stays off: it costs two blur passes per frame (bloom = 1 to try).
+sunDirection     = [0.62, 0.42, 0.40]    # where the sun is (pointing at it); lower y = longer shadows, more form on the models
+sunColor         = [1.00, 0.82, 0.60]    # warm sun
+sunIntensity     = 1.55 
+ambientColor     = [0.30, 0.38, 0.55]    # the sky's fill light: cool, so shadows read blue next to the warm sun
+ambientIntensity = 0.50 
+hemiStrength     = 0.80                  # 0..1: ambient from the SKY above and the GROUND below (0 = one flat colour)
+groundTint       = [0.42, 0.50, 0.30]    # colour of the light bounced up from the ground
+
+[Shadow]
+strength    = 0.90                       # how dark the sun's shadows are (1 = fully sun-blocked)
+ambientFill = 0.45                       # share of the ambient kept INSIDE shadows: lower = deeper shadows
+
+[Fog]
+fogColor         = [0.66, 0.72, 0.82] 
+fogDensity       = 0.0040 
+fogHeightFalloff = 0.035                  # >0: the fog thins out with altitude (valleys hold more)
+fogSunScatter    = 0.40                  # 0..1: the fog glows toward the sun (aerial perspective)
+
+[Sky]
+skyHaze    = 0.45                        # 0..1: the horizon fades into the fog colour
+skySunSize = 0.9996                         # cos of the sun disc's edge (0.9995 ~ 1.8 deg); 1.0 = no disc
+skySunGlow = 0.45                        # the halo around the sun (0 = off)
+
+[Surface]
+wrap            = 0.20                   # 0..1: half-Lambert wrap, softens the sun's terminator on skin and foliage
+fresnel         = 0.0                    # 0..1: sky sheen at grazing angles (0 = none: walls and roofs must not look wet / glossy)
+specPower       = 40
+specStrength    = 0.0                    # the old Blinn-Phong highlight (0 = off; the PBR below carries the shine)
+pbrRoughness    = 0.90                   # 0.2 glossy .. 1 matte (a material with no maps): buildings and ground read as matte, like a stylised mobile shooter
+pbrMetallic     = 0.0
+pbrSpecular     = 0.20                   # 0 = no specular at all; the sky-reflection of every surface scales with this, so keep it low
+groundDetail      = 0.12                 # 0..1: procedural variation on flat-colour ground
+groundDetailScale = 0.45
+
+[Grading]
+exposure   = 1.05 
+gamma      = 2.40
+contrast   = 1.12 
+saturation = 1.10 
+colorGrade = [1.04, 1.00, 0.93]          # per-channel multiplier: warm / cool tint
+dither     = 1.0                         # breaks up 8-bit banding in gradients
+
+[Post]
+bloom          = 0                       # 1 = glow (costs two blur passes every frame)
+bloomIntensity = 0.14
+bloomThreshold = 0.9
+bloomSoftKnee  = 0.2
+bloomRadius    = 0.6
+vignette       = 0.30 
+chromatic      = 0.0
+grain          = 0.0
+sharpen        = 0.35 

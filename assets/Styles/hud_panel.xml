@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backpack / Store panel: dark glass with two cut corners and a thin orange header line. No border. -->
+<style>
+    <vector width="560au" height="400au" viewportWidth="560" viewportHeight="400" quality="1">
+        <path pathData="M14,0 L560,0 L560,386 L546,400 L0,400 L0,14 Z" fillColor="#F2141C2B" fillColor2="#F20A0F18" fillAngle="90"/>
+        <path pathData="M14,0 L560,0 L560,4 L0,4 L0,14 Z" fillColor="#FFFF8A1F"/>
+    </vector>
+</style>

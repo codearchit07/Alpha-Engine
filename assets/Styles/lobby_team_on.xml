@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lobby team button, the player's team: orange rim. -->
+<style>
+    <text color="#FFFFFF"/>
+    <vector width="200au" height="40au" viewportWidth="200" viewportHeight="40" quality="2">
+        <path pathData="M1.5,1.5 L198.5,1.5 L198.5,38.5 L1.5,38.5 Z" fillColor="#B3402308" strokeColor="#FFFFC21A" strokeWidth="3"/>
+    </vector>
+</style>

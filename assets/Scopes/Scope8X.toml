@@ -1,0 +1,6 @@
+[ScopeData]
+# a long-range optic
+Label = "8X"
+Zoom = 8.0
+Overlay = "ui/ui_Scope_8x.png"
+HideCrosshair = true

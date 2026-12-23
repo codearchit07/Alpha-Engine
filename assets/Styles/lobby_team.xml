@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lobby team button: dark glass, thin line. -->
+<style>
+    <text color="#F1F5F9"/>
+    <vector width="200au" height="40au" viewportWidth="200" viewportHeight="40" quality="2">
+        <path pathData="M0,0 L200,0 L200,40 L0,40 Z" fillColor="#990B1220" strokeColor="#38FFFFFF" strokeWidth="1.5"/>
+    </vector>
+</style>

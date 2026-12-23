@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<style>
+    <text color="#FFFFFF"/>
+    <vector width="120au" height="52au" viewportWidth="120" viewportHeight="52" quality="2">
+        <path pathData="M8,0 L120,0 L120,44 L112,52 L0,52 L0,8 Z" fillColor="#F2FF9A2B" fillColor2="#F2EF4D1B" fillAngle="90"/>
+        <path pathData="M8,0 L120,0 L120,20 L0,20 L0,8 Z" fillColor="#26FFFFFF"/>
+    </vector>
+</style>

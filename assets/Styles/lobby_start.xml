@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lobby START button: a slanted hot-orange slab with a bright rim and a soft highlight on its upper half. -->
+<style>
+    <text color="#2A1200"/>
+    <vector width="320au" height="76au" viewportWidth="320" viewportHeight="76" quality="2">
+        <path pathData="M14,2 L318,2 L306,74 L2,74 Z" fillColor="#FFFFB21E" fillColor2="#FFFF4A12" fillAngle="90" strokeColor="#FFFFE9A6" strokeWidth="3"/>
+        <path pathData="M18,6 L312,6 L309,30 L15,30 Z" fillColor="#2EFFFFFF"/>
+    </vector>
+</style>
